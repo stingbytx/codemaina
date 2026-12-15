@@ -1,0 +1,4956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="https://d16ilfvy4mv02r.cloudfront.net/workspaces/e0d31699d784070089cd9591137efcce/001458e2-428e-49c0-85a3-27fcdb81dd06/files/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NOETIC — Intelligence That Moves Beyond Thinking</title>
+<meta name="description" content="NOETIC is the next generation of Agentic AI: autonomous agents that understand, reason, plan, and execute complex work. One intelligence. Infinite possibilities.">
+<meta name="theme-color" content="#030712">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NOETIC — Intelligence That Moves Beyond Thinking">
+<meta property="og:description" content="Autonomous agents that understand, reason, plan, and execute. The next evolution of intelligence.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23030712'/%3E%3Cpath d='M20 6 32 13v14l-12 7-12-7V13Z' fill='none' stroke='%23258BFF' stroke-width='1.4'/%3E%3Ccircle cx='20' cy='20' r='3' fill='%2300D4FF'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+
+<style>
+/* ============================================================
+   NOETIC — Premium Agentic AI
+   Design system + layout
+   ============================================================ */
+
+:root{
+  --bg:#030712;
+  --bg-2:#071326;
+  --card:#0A1930;
+  --blue:#1769FF;
+  --electric:#258BFF;
+  --cyan:#00D4FF;
+  --text:#F5F8FF;
+  --muted:#94A9C8;
+
+  --line:rgba(148,169,200,.13);
+  --line-strong:rgba(148,169,200,.22);
+  --line-blue:rgba(37,139,255,.32);
+
+  --glass:rgba(10,25,48,.42);
+  --glass-2:rgba(7,19,38,.62);
+
+  --font-sans:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --font-serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+
+  --ease:cubic-bezier(.16,1,.3,1);
+  --ease-io:cubic-bezier(.65,.05,.36,1);
+  --pad:clamp(20px,4.6vw,64px);
+  --max:1320px;
+  --nav-h:72px;
+
+  --shadow-blue:0 30px 80px -40px rgba(23,105,255,.55);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+html{
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:auto;
+  background:var(--bg);
+  overflow-x:clip;
+}
+
+body{
+  margin:0;
+  min-width:320px;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:1.6;
+  letter-spacing:-.005em;
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background:
+    radial-gradient(1100px 720px at 82% -6%,rgba(23,105,255,.17),transparent 62%),
+    radial-gradient(820px 620px at -6% 36%,rgba(0,212,255,.06),transparent 68%),
+    radial-gradient(900px 700px at 50% 108%,rgba(23,105,255,.10),transparent 70%);
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:60;
+  pointer-events:none;
+  opacity:.045;
+  mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+::selection{background:rgba(37,139,255,.35);color:#fff}
+
+::-webkit-scrollbar{width:9px}
+::-webkit-scrollbar-track{background:#030712}
+::-webkit-scrollbar-thumb{background:#142c4f;border-radius:9px;border:2px solid #030712}
+::-webkit-scrollbar-thumb:hover{background:#1d3f6f}
+
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4,p{margin:0}
+input,textarea{font:inherit}
+
+:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:3px}
+
+.skip{
+  position:fixed;top:-100px;left:24px;z-index:300;
+  padding:10px 18px;border-radius:8px;background:var(--blue);color:#fff;
+  font-size:13px;transition:top .3s var(--ease);
+}
+.skip:focus{top:16px}
+
+/* ---------- layout helpers ---------- */
+
+.container{
+  width:100%;
+  max-width:var(--max);
+  margin-inline:auto;
+  padding-inline:var(--pad);
+  position:relative;
+  z-index:2;
+}
+
+.section{
+  position:relative;
+  padding-block:clamp(86px,10.5vw,164px);
+  z-index:1;
+}
+
+.section--tight{padding-block:clamp(70px,8vw,120px)}
+
+.rule{
+  height:1px;width:100%;
+  background:linear-gradient(90deg,transparent,var(--line) 15%,var(--line) 85%,transparent);
+}
+
+.kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  font-family:var(--font-mono);
+  font-size:10px;
+  font-weight:400;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:#83a0c4;
+  white-space:nowrap;
+}
+.kicker::before{
+  content:"";
+  width:26px;height:1px;
+  background:linear-gradient(90deg,var(--cyan),rgba(0,212,255,.05));
+  flex:none;
+}
+.kicker--plain::before{display:none}
+
+.h2{
+  font-size:clamp(34px,4.4vw,62px);
+  line-height:1.02;
+  letter-spacing:-.04em;
+  font-weight:500;
+  margin-top:22px;
+  max-width:19ch;
+  text-wrap:balance;
+}
+
+.h2 .serif,.serif{
+  font-family:var(--font-serif);
+  font-style:italic;
+  font-weight:400;
+  letter-spacing:-.015em;
+}
+
+.grad{
+  background:linear-gradient(102deg,#F5F8FF 4%,#a8d8ff 48%,#258BFF 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+}
+
+.lead{
+  font-size:clamp(15px,1.15vw,17px);
+  line-height:1.7;
+  color:var(--muted);
+  max-width:48ch;
+  font-weight:400;
+}
+
+.body-copy{
+  font-size:15.5px;
+  line-height:1.72;
+  color:var(--muted);
+}
+
+.mono{
+  font-family:var(--font-mono);
+  font-size:10px;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:#7d97ba;
+}
+
+.section-head{
+  display:grid;
+  grid-template-columns:minmax(0,1.12fr) minmax(0,.78fr);
+  gap:clamp(26px,5vw,80px);
+  align-items:end;
+  margin-bottom:clamp(44px,5.6vw,78px);
+}
+
+.section-head__aside{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  padding-bottom:6px;
+}
+
+.section-head__aside .lead{max-width:42ch}
+
+/* ---------- glass / buttons ---------- */
+
+.glass{
+  background:linear-gradient(158deg,rgba(13,33,62,.62),rgba(7,19,38,.45));
+  border:1px solid var(--line);
+  -webkit-backdrop-filter:blur(18px) saturate(130%);
+  backdrop-filter:blur(18px) saturate(130%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.045),0 30px 70px -50px rgba(0,0,0,.9);
+}
+
+.btn{
+  --btn-bg:rgba(255,255,255,.04);
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:11px;
+  height:50px;
+  padding:0 24px;
+  border-radius:999px;
+  border:1px solid var(--line-strong);
+  background:var(--btn-bg);
+  color:var(--text);
+  font-size:13.5px;
+  font-weight:500;
+  letter-spacing:.005em;
+  white-space:nowrap;
+  cursor:pointer;
+  overflow:hidden;
+  transition:border-color .45s var(--ease),background .45s var(--ease),color .3s,box-shadow .45s var(--ease),transform .45s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.btn svg{width:15px;height:15px;flex:none;transition:transform .45s var(--ease)}
+.btn:hover{border-color:rgba(37,139,255,.55);background:rgba(37,139,255,.09);box-shadow:0 18px 45px -30px rgba(37,139,255,.9)}
+.btn:hover svg{transform:translateX(3px)}
+
+.btn--primary{
+  border-color:rgba(140,190,255,.45);
+  background:linear-gradient(180deg,#3280ff 0%,#1769FF 55%,#0f57e0 100%);
+  color:#fff;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.28),
+    inset 0 -8px 18px rgba(3,7,18,.22),
+    0 14px 34px -14px rgba(23,105,255,.85);
+}
+.btn--primary::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 66%);
+  transform:translateX(-120%);
+  transition:transform .8s var(--ease);
+}
+.btn--primary:hover{background:linear-gradient(180deg,#3d88ff,#1e73ff 60%,#115ee9);border-color:rgba(180,215,255,.65);color:#fff}
+.btn--primary:hover::after{transform:translateX(120%)}
+
+.btn--ghost{
+  background:rgba(7,19,38,.35);
+  border-color:rgba(148,169,200,.2);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+}
+.btn--ghost:hover{background:rgba(23,105,255,.1);border-color:rgba(37,139,255,.45)}
+
+.btn--sm{height:40px;padding:0 18px;font-size:12.5px}
+.btn--lg{height:56px;padding:0 30px;font-size:14px}
+
+/* ---------- custom cursor ---------- */
+
+.cursor-dot,.cursor-ring{
+  position:fixed;
+  top:0;left:0;
+  z-index:400;
+  pointer-events:none;
+  border-radius:50%;
+  opacity:0;
+  will-change:transform;
+}
+.cursor-dot{
+  width:5px;height:5px;
+  margin:-2.5px 0 0 -2.5px;
+  background:#dff3ff;
+  box-shadow:0 0 12px rgba(0,212,255,.9);
+  transition:opacity .3s,width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease),background .3s;
+}
+.cursor-ring{
+  width:32px;height:32px;
+  margin:-16px 0 0 -16px;
+  border:1px solid rgba(120,190,255,.45);
+  transition:opacity .3s,width .4s var(--ease),height .4s var(--ease),margin .4s var(--ease),border-color .3s,background .3s;
+}
+body.cursor-ready .cursor-dot,body.cursor-ready .cursor-ring{opacity:1}
+body.cursor-hover .cursor-dot{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;background:#fff}
+body.cursor-hover .cursor-ring{
+  width:52px;height:52px;margin:-26px 0 0 -26px;
+  border-color:rgba(0,212,255,.65);
+  background:rgba(0,212,255,.05);
+}
+@media (hover:hover) and (pointer:fine){
+  body.cursor-active,body.cursor-active a,body.cursor-active button,body.cursor-active [role="tab"]{cursor:none}
+}
+
+/* ---------- intro ---------- */
+
+.intro{
+  position:fixed;
+  inset:0;
+  z-index:250;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#030712;
+  transition:opacity .9s var(--ease),visibility .9s;
+}
+.intro.is-done{opacity:0;visibility:hidden;pointer-events:none}
+.intro__inner{display:flex;flex-direction:column;align-items:center;gap:26px}
+.intro__mark{width:52px;height:52px;color:var(--electric);animation:introSpin 6s linear infinite}
+.intro__mark svg{width:100%;height:100%}
+.intro__bar{width:170px;height:1px;background:rgba(148,169,200,.16);overflow:hidden;position:relative}
+.intro__bar span{position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--cyan),transparent);transform:translateX(-100%);animation:introBar 1.25s var(--ease-io) infinite}
+.intro__label{font-family:var(--font-mono);font-size:9px;letter-spacing:.34em;color:#6d87aa;text-transform:uppercase}
+@keyframes introSpin{to{transform:rotate(360deg)}}
+@keyframes introBar{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
+
+/* ---------- navigation ---------- */
+
+.nav{
+  position:fixed;
+  top:0;left:0;right:0;
+  z-index:120;
+  padding:calc(18px + env(safe-area-inset-top)) calc(var(--pad) + env(safe-area-inset-right)) 0 calc(var(--pad) + env(safe-area-inset-left));
+  transition:padding .55s var(--ease);
+}
+.nav-inner{
+  max-width:var(--max);
+  height:var(--nav-h);
+  margin-inline:auto;
+  padding:0 12px 0 20px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  border-radius:16px;
+  border:1px solid rgba(148,169,200,.07);
+  background:rgba(6,16,32,.22);
+  -webkit-backdrop-filter:blur(12px) saturate(130%);
+  backdrop-filter:blur(12px) saturate(130%);
+  transition:background .55s var(--ease),border-color .55s var(--ease),box-shadow .55s var(--ease),-webkit-backdrop-filter .55s var(--ease),backdrop-filter .55s var(--ease);
+}
+.nav.is-scrolled{padding-top:max(10px,env(safe-area-inset-top))}
+.nav.is-scrolled .nav-inner,.nav.is-open .nav-inner{
+  background:rgba(6,16,32,.74);
+  border-color:rgba(148,169,200,.14);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);
+  backdrop-filter:blur(22px) saturate(150%);
+  box-shadow:0 24px 60px -36px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.055);
+}
+
+.brand{display:flex;align-items:center;gap:11px;flex:none;position:relative;z-index:2}
+.brand__mark{width:30px;height:30px;color:#9fd2ff;flex:none}
+.brand__mark svg{width:100%;height:100%;overflow:visible}
+.brand__name{font-size:14px;font-weight:600;letter-spacing:.24em;color:var(--text);line-height:1}
+.brand__sub{
+  display:block;
+  font-family:var(--font-mono);
+  font-size:7px;
+  letter-spacing:.28em;
+  color:#6f8cb0;
+  margin-top:5px;
+  font-weight:400;
+}
+
+.nav-links{display:flex;align-items:center;gap:2px;margin-inline:auto}
+.nav-link{
+  position:relative;
+  padding:10px 14px;
+  font-size:12.5px;
+  font-weight:450;
+  letter-spacing:.01em;
+  color:rgba(245,248,255,.66);
+  border-radius:8px;
+  transition:color .3s var(--ease);
+  white-space:nowrap;
+}
+.nav-link::after{
+  content:"";
+  position:absolute;
+  left:50%;bottom:3px;
+  width:16px;height:1px;
+  background:var(--cyan);
+  opacity:0;
+  transform:translateX(-50%) scaleX(0);
+  transform-origin:center;
+  transition:transform .45s var(--ease),opacity .45s,box-shadow .45s;
+  box-shadow:0 0 8px rgba(0,212,255,.8);
+}
+.nav-link:hover{color:#fff}
+.nav-link:hover::after{opacity:.6;transform:translateX(-50%) scaleX(1)}
+.nav-link.is-active{color:#fff}
+.nav-link.is-active::after{opacity:1;transform:translateX(-50%) scaleX(1)}
+
+.nav-actions{display:flex;align-items:center;gap:6px;flex:none;position:relative;z-index:2}
+.nav-signin{
+  padding:10px 14px;
+  font-size:12.5px;
+  color:rgba(245,248,255,.72);
+  border-radius:8px;
+  transition:color .3s;
+  white-space:nowrap;
+  cursor:pointer;
+}
+.nav-signin:hover{color:#fff}
+
+.nav-burger{
+  display:none;
+  width:44px;height:44px;
+  border-radius:10px;
+  border:1px solid rgba(148,169,200,.16);
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:6px;
+  cursor:pointer;
+  background:rgba(10,25,48,.35);
+}
+.nav-burger span{
+  display:block;
+  width:17px;height:1px;
+  background:#dcebff;
+  transition:transform .4s var(--ease),opacity .25s;
+}
+.nav-burger.is-open span:first-child{transform:translateY(3.5px) rotate(45deg)}
+.nav-burger.is-open span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+
+.mobile-menu{
+  position:fixed;
+  inset:0;
+  z-index:110;
+  padding:calc(var(--nav-h) + 54px) calc(var(--pad) + env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) calc(var(--pad) + env(safe-area-inset-left));
+  height:100vh;
+  height:100dvh;
+  -webkit-overflow-scrolling:touch;
+  background:rgba(3,7,18,.94);
+  -webkit-backdrop-filter:blur(28px) saturate(140%);
+  backdrop-filter:blur(28px) saturate(140%);
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(-14px);
+  transition:opacity .5s var(--ease),transform .5s var(--ease),visibility .5s;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+}
+.mobile-menu.is-open{opacity:1;visibility:visible;transform:none}
+.mobile-menu__label{font-family:var(--font-mono);font-size:9px;letter-spacing:.3em;color:#6f8cb0;margin-bottom:8px}
+.mm-link{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  padding:16px 0;
+  border-bottom:1px solid rgba(148,169,200,.1);
+  font-size:clamp(26px,7vw,38px);
+  letter-spacing:-.03em;
+  line-height:1.1;
+  color:rgba(245,248,255,.82);
+  transition:color .3s,padding-left .4s var(--ease);
+}
+.mm-link i{font-family:var(--font-mono);font-style:normal;font-size:9px;letter-spacing:.2em;color:#5c7898}
+.mm-link:hover{color:#fff;padding-left:6px}
+.mobile-menu__actions{display:flex;flex-direction:column;gap:10px;margin-top:30px}
+.mobile-menu__actions .btn{width:100%}
+.mobile-menu__meta{margin-top:auto;padding-top:28px;font-family:var(--font-mono);font-size:9px;letter-spacing:.2em;color:#5e7898}
+
+main section[id],.footer[id]{scroll-margin-top:calc(var(--nav-h) + 28px)}
+
+/* ---------- hero ---------- */
+
+.hero{
+  position:relative;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  align-items:center;
+  padding-top:calc(var(--nav-h) + 96px);
+  padding-bottom:clamp(90px,12vh,130px);
+  overflow:hidden;
+  isolation:isolate;
+}
+.hero-canvas{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  will-change:opacity;
+}
+.hero-canvas canvas{width:100%;height:100%;display:block}
+.hero-fallback{
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  opacity:0;
+  background:
+    radial-gradient(46% 52% at 70% 44%,rgba(37,139,255,.34),rgba(23,105,255,.12) 45%,transparent 70%),
+    radial-gradient(22% 26% at 70% 44%,rgba(140,220,255,.35),transparent 70%),
+    radial-gradient(60% 60% at 70% 44%,rgba(0,212,255,.06),transparent 70%);
+  filter:blur(10px);
+  transition:opacity .8s;
+}
+.hero.no-webgl .hero-fallback{opacity:1}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(3,7,18,.97) 0%,rgba(3,7,18,.9) 32%,rgba(3,7,18,.68) 48%,rgba(3,7,18,.26) 64%,rgba(3,7,18,0) 82%),
+    linear-gradient(180deg,rgba(3,7,18,.55) 0%,transparent 22%,transparent 72%,var(--bg) 100%);
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:0;
+  height:200px;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(180deg,transparent,var(--bg) 88%);
+}
+
+.hero-inner{width:100%;position:relative;z-index:2}
+.hero-copy{max-width:min(780px,100%)}
+
+.status-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  height:32px;
+  padding:0 14px 0 12px;
+  border-radius:999px;
+  border:1px solid rgba(0,212,255,.22);
+  background:rgba(6,20,38,.5);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 30px -12px rgba(0,212,255,.5);
+  margin-bottom:30px;
+}
+.status-pill__dot{
+  position:relative;
+  width:6px;height:6px;
+  border-radius:50%;
+  background:var(--cyan);
+  box-shadow:0 0 10px var(--cyan);
+  flex:none;
+}
+.status-pill__dot::after{
+  content:"";
+  position:absolute;
+  inset:-4px;
+  border-radius:50%;
+  border:1px solid rgba(0,212,255,.45);
+  animation:pillPulse 2.6s var(--ease-io) infinite;
+}
+@keyframes pillPulse{
+  0%{transform:scale(.6);opacity:.9}
+  70%{transform:scale(1.9);opacity:0}
+  100%{transform:scale(1.9);opacity:0}
+}
+.status-pill__text{
+  font-family:var(--font-mono);
+  font-size:9px;
+  letter-spacing:.24em;
+  color:#b6e9ff;
+  text-transform:uppercase;
+}
+
+.hero .eyebrow{
+  font-family:var(--font-mono);
+  font-size:10px;
+  letter-spacing:.3em;
+  color:#8fa9c9;
+  text-transform:uppercase;
+  margin-bottom:26px;
+}
+
+.hero-title{
+  font-size:clamp(40px,5.9vw,88px);
+  line-height:.96;
+  letter-spacing:-.045em;
+  font-weight:500;
+  margin:0 0 30px;
+  max-width:100%;
+}
+.hero-title .serif{
+  display:inline-block;
+  font-size:.96em;
+  line-height:.98;
+  letter-spacing:-.02em;
+  padding-bottom:.08em;
+}
+.hero-title .serif .grad{
+  background:linear-gradient(100deg,#f2f8ff 0%,#bfe6ff 38%,#6fc0ff 72%,#3d9bff 100%);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+}
+
+.hero-sub{
+  font-size:clamp(15px,1.2vw,17px);
+  line-height:1.68;
+  color:#a9bcd6;
+  max-width:52ch;
+  margin-bottom:38px;
+}
+
+.hero-cta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+
+.hero-foot{
+  margin-top:clamp(40px,5vw,58px);
+  display:flex;
+  align-items:center;
+  gap:26px;
+  flex-wrap:wrap;
+}
+.hero-foot__item{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  font-family:var(--font-mono);
+  font-size:9px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:#7189a9;
+}
+.hero-foot__item::before{content:"";width:4px;height:4px;border-radius:50%;background:rgba(37,139,255,.7)}
+.hero-foot__item:first-child::before{display:none}
+
+.scroll-cue{
+  position:absolute;
+  bottom:26px;left:50%;
+  transform:translateX(-50%);
+  z-index:3;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  pointer-events:none;
+}
+.scroll-cue__txt{font-family:var(--font-mono);font-size:8px;letter-spacing:.32em;color:#6883a4}
+.scroll-cue__line{width:1px;height:46px;background:rgba(148,169,200,.2);position:relative;overflow:hidden}
+.scroll-cue__line::after{
+  content:"";
+  position:absolute;top:-50%;left:0;
+  width:1px;height:50%;
+  background:linear-gradient(180deg,transparent,var(--cyan));
+  animation:cueDrop 2.4s var(--ease-io) infinite;
+}
+@keyframes cueDrop{0%{transform:translateY(0)}70%,100%{transform:translateY(300%)}}
+
+/* ---------- introduction ---------- */
+
+.intro-section{position:relative}
+.intro-section::before{
+  content:"";
+  position:absolute;
+  left:0;right:0;top:0;
+  width:min(1200px,100%);
+  height:1px;
+  margin-inline:auto;
+  background:linear-gradient(90deg,transparent,rgba(37,139,255,.35),transparent);
+}
+
+.diff-strip{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+  border-radius:16px;
+  overflow:hidden;
+  margin-bottom:clamp(44px,5.5vw,72px);
+}
+.diff-strip__cell{
+  background:linear-gradient(180deg,rgba(8,21,40,.7),rgba(5,14,28,.75));
+  padding:26px 28px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.diff-strip__cell span.mono{color:#627d9f}
+.diff-strip__cell strong{font-size:16px;font-weight:500;letter-spacing:-.01em}
+.diff-strip__cell p{font-size:13.5px;color:var(--muted);line-height:1.6}
+.diff-strip__cell--now{position:relative}
+.diff-strip__cell--now::before{
+  content:"";
+  position:absolute;left:0;top:0;bottom:0;width:1px;
+  background:linear-gradient(180deg,transparent,var(--electric),transparent);
+  box-shadow:0 0 20px var(--electric);
+}
+.diff-strip__cell--now strong{color:#cfe8ff}
+
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(14px,1.6vw,22px);
+}
+
+.feature-card{
+  position:relative;
+  padding:clamp(26px,2.6vw,34px);
+  border-radius:20px;
+  min-height:330px;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  background:
+    radial-gradient(120% 100% at 80% 0%,rgba(23,105,255,.13),transparent 58%),
+    linear-gradient(165deg,rgba(13,33,62,.55),rgba(6,17,33,.6));
+  border:1px solid var(--line);
+  transform-style:preserve-3d;
+  transition:border-color .5s var(--ease),box-shadow .5s var(--ease);
+  will-change:transform;
+}
+.feature-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  pointer-events:none;
+  background:radial-gradient(360px 260px at var(--mx,50%) var(--my,0%),rgba(37,139,255,.13),transparent 65%);
+  opacity:0;
+  transition:opacity .5s;
+}
+.feature-card:hover{border-color:rgba(37,139,255,.34);box-shadow:0 40px 90px -60px rgba(23,105,255,.85)}
+.feature-card:hover::after{opacity:1}
+
+.feature-card__top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:auto}
+.feature-card__num{
+  font-family:var(--font-serif);
+  font-style:italic;
+  font-size:clamp(44px,4vw,60px);
+  line-height:.8;
+  color:rgba(245,248,255,.16);
+  letter-spacing:-.03em;
+  transition:color .5s;
+}
+.feature-card:hover .feature-card__num{color:rgba(140,205,255,.42)}
+.feature-card__glyph{width:44px;height:44px;color:#69b6ff;opacity:.85}
+.feature-card__glyph svg{width:100%;height:100%}
+.feature-card__glyph .spin-slow{transform-origin:center;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.feature-card h3{
+  font-size:clamp(21px,1.8vw,25px);
+  font-weight:500;
+  letter-spacing:-.025em;
+  margin:34px 0 10px;
+}
+.feature-card p{font-size:14.5px;line-height:1.65;color:var(--muted);max-width:34ch}
+.feature-card__line{
+  margin-top:26px;
+  height:1px;width:100%;
+  background:linear-gradient(90deg,rgba(37,139,255,.5),rgba(148,169,200,.12) 45%,transparent);
+  transform:scaleX(.25);
+  transform-origin:left;
+  transition:transform .7s var(--ease);
+}
+.feature-card:hover .feature-card__line{transform:scaleX(1)}
+
+/* ---------- ecosystem ---------- */
+
+.ecosystem{position:relative;overflow:hidden}
+.ecosystem::before{
+  content:"";
+  position:absolute;
+  left:50%;top:48%;
+  width:min(1100px,100%);
+  height:min(1100px,100%);
+  transform:translate(-50%,-50%);
+  background:radial-gradient(circle,rgba(23,105,255,.09),transparent 62%);
+  pointer-events:none;
+}
+
+.eco-stage{
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1.52fr) minmax(0,.78fr);
+  min-height:600px;
+  border-radius:26px;
+  overflow:hidden;
+  border:1px solid rgba(148,169,200,.14);
+  background:
+    radial-gradient(circle at 34% 46%,rgba(23,105,255,.13),transparent 56%),
+    linear-gradient(160deg,rgba(8,22,42,.62),rgba(4,11,23,.72));
+  box-shadow:0 60px 120px -80px rgba(23,105,255,.5),inset 0 1px 0 rgba(255,255,255,.04);
+}
+.eco-stage::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background-image:
+    linear-gradient(rgba(148,169,200,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(148,169,200,.045) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(circle at 36% 48%,rgba(0,0,0,.8),transparent 72%);
+  -webkit-mask-image:radial-gradient(circle at 36% 48%,rgba(0,0,0,.8),transparent 72%);
+  opacity:.6;
+}
+
+.eco-canvas-wrap{position:relative;min-height:580px;z-index:1}
+.eco-canvas-wrap canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.eco-hint{
+  position:absolute;
+  left:26px;bottom:22px;
+  display:flex;align-items:center;gap:9px;
+  font-family:var(--font-mono);
+  font-size:8.5px;letter-spacing:.2em;
+  color:#6b86a8;
+  text-transform:uppercase;
+  pointer-events:none;
+}
+.eco-hint::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--electric);box-shadow:0 0 8px var(--electric);animation:blink 2.4s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+
+.eco-rail{
+  position:relative;
+  z-index:2;
+  border-left:1px solid var(--line);
+  padding:26px;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  background:linear-gradient(180deg,rgba(5,14,28,.55),rgba(5,14,28,.78));
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+}
+.eco-rail__head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:6px}
+.eco-rail__head .mono{font-size:8.5px;letter-spacing:.22em;color:#6d87aa}
+
+.agent-list{display:flex;flex-direction:column;gap:3px}
+.agent-btn{
+  display:grid;
+  grid-template-columns:26px minmax(0,1fr) 14px;
+  align-items:center;
+  gap:10px;
+  width:100%;
+  padding:10px 11px;
+  border-radius:9px;
+  border:1px solid transparent;
+  text-align:left;
+  color:rgba(245,248,255,.62);
+  font-size:12.5px;
+  letter-spacing:-.005em;
+  cursor:pointer;
+  transition:background .35s,border-color .35s,color .35s,padding-left .35s var(--ease);
+}
+.agent-btn__idx{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.1em;color:#5f7c9f;transition:color .35s}
+.agent-btn__arrow{width:12px;height:12px;opacity:.35;transition:opacity .35s,transform .35s var(--ease)}
+.agent-btn:hover,.agent-btn.is-active{
+  background:rgba(37,139,255,.08);
+  border-color:rgba(37,139,255,.22);
+  color:#eef7ff;
+  padding-left:14px;
+}
+.agent-btn:hover .agent-btn__idx,.agent-btn.is-active .agent-btn__idx{color:var(--cyan)}
+.agent-btn:hover .agent-btn__arrow,.agent-btn.is-active .agent-btn__arrow{opacity:.9;transform:translateX(2px)}
+
+.eco-panel{
+  margin-top:auto;
+  padding-top:18px;
+  border-top:1px solid var(--line);
+  min-height:186px;
+}
+.eco-panel__head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.eco-panel__id{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.22em;color:var(--cyan)}
+.eco-panel__pulse{display:flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:7.5px;letter-spacing:.18em;color:#6b86a8}
+.eco-panel__pulse i{width:4px;height:4px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan);animation:blink 2s infinite}
+.eco-panel h3{font-size:18px;font-weight:500;letter-spacing:-.02em;margin-bottom:8px}
+.eco-panel p{font-size:12.8px;line-height:1.62;color:var(--muted);min-height:62px}
+.eco-panel__tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.eco-panel__tags span{
+  font-family:var(--font-mono);
+  font-size:8px;letter-spacing:.12em;
+  text-transform:uppercase;
+  padding:4px 7px;
+  border-radius:4px;
+  border:1px solid rgba(37,139,255,.2);
+  color:#8fb8dc;
+  background:rgba(37,139,255,.05);
+}
+
+/* ---------- capabilities ---------- */
+
+.cap-grid{
+  display:grid;
+  grid-template-columns:repeat(12,minmax(0,1fr));
+  gap:clamp(12px,1.5vw,20px);
+}
+
+.cap-card{
+  position:relative;
+  grid-column:span 4;
+  min-height:318px;
+  padding:clamp(24px,2.4vw,32px);
+  border-radius:20px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  background:
+    linear-gradient(160deg,rgba(12,31,58,.55),rgba(6,17,33,.66));
+  display:flex;
+  flex-direction:column;
+  transition:border-color .5s var(--ease),transform .6s var(--ease),box-shadow .6s var(--ease);
+  will-change:transform;
+}
+.cap-card--wide{grid-column:span 7}
+.cap-card--mid{grid-column:span 5}
+.cap-card--full{grid-column:span 12;min-height:260px}
+.cap-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(440px 340px at var(--mx,50%) var(--my,0%),rgba(37,139,255,.15),transparent 62%);
+  opacity:0;
+  transition:opacity .55s;
+  pointer-events:none;
+}
+.cap-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  border:1px solid transparent;
+  background:linear-gradient(140deg,rgba(37,139,255,.45),transparent 32%,transparent 70%,rgba(0,212,255,.22)) border-box;
+  -webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);
+  mask-composite:exclude;
+  opacity:0;
+  transition:opacity .55s;
+  pointer-events:none;
+}
+.cap-card:hover{border-color:rgba(37,139,255,.28);transform:translateY(-4px);box-shadow:0 50px 100px -70px rgba(23,105,255,.9)}
+.cap-card:hover::before,.cap-card:hover::after{opacity:1}
+
+.cap-top{display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative;z-index:2}
+.cap-idx{font-family:var(--font-mono);font-size:9px;letter-spacing:.18em;color:#6f8cb0}
+.cap-tag{font-family:var(--font-mono);font-size:8px;letter-spacing:.16em;color:#5f7c9f;text-transform:uppercase}
+.cap-visual{
+  position:relative;
+  height:152px;
+  display:flex;
+  align-items:center;
+  margin:12px 0 2px;
+  pointer-events:none;
+  color:#6cc3ff;
+}
+.cap-visual::before{
+  content:"";
+  position:absolute;
+  left:2%;top:50%;
+  width:200px;height:164px;
+  transform:translateY(-50%);
+  background:radial-gradient(circle at 42% 50%,rgba(37,139,255,.15),rgba(0,212,255,.04) 45%,transparent 70%);
+  filter:blur(8px);
+  pointer-events:none;
+}
+.cap-card--full .cap-visual::before{left:auto;right:12%;width:260px}
+.cap-visual svg{position:relative;height:100%;width:auto;max-width:100%;overflow:visible}
+.cap-visual svg path:not([fill]),.cap-visual svg circle:not([fill]){fill:none}
+.cap-card--wide .cap-visual,.cap-card--full .cap-visual{height:164px}
+.cap-card h3{
+  position:relative;z-index:2;
+  font-size:clamp(18px,1.6vw,21px);
+  font-weight:500;
+  letter-spacing:-.025em;
+  margin-top:auto;
+}
+.cap-card p{
+  position:relative;z-index:2;
+  font-size:13.5px;
+  line-height:1.62;
+  color:var(--muted);
+  margin-top:8px;
+  max-width:44ch;
+}
+.cap-card--full p{max-width:70ch}
+.cap-card--full .cap-visual{position:absolute;right:34px;top:50%;transform:translateY(-50%);width:42%;height:170px;margin:0;opacity:.9}
+.cap-card--full h3{max-width:20ch}
+.cap-card--full p{max-width:42ch}
+
+/* capability SVG animations */
+.cap-visual .rotate{transform-origin:center;animation:spin 26s linear infinite}
+.cap-visual .rotate-rev{transform-origin:center;animation:spinRev 34s linear infinite}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+.cap-visual .dash{stroke-dasharray:5 7;animation:dashMove 9s linear infinite}
+@keyframes dashMove{to{stroke-dashoffset:-120}}
+.cap-visual .pulse{transform-box:fill-box;transform-origin:center;animation:capPulse 3.2s var(--ease-io) infinite}
+.cap-visual .pulse-2{animation-delay:1.1s}
+.cap-visual .pulse-3{animation-delay:2.2s}
+@keyframes capPulse{0%,100%{transform:scale(.7);opacity:.25}45%{transform:scale(1.15);opacity:.9}}
+.cap-visual .bar{transform-box:fill-box;transform-origin:bottom;animation:capBar 2.8s var(--ease-io) infinite}
+@keyframes capBar{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.cap-visual .sweep{transform-origin:100px 100px;animation:spin 7s linear infinite}
+.cap-visual .flow{stroke-dasharray:8 10;animation:dashMove 4.5s linear infinite}
+.cap-visual .node-blink{animation:capBlink 3.4s var(--ease-io) infinite}
+.cap-visual .node-blink:nth-child(2){animation-delay:.5s}
+.cap-visual .node-blink:nth-child(3){animation-delay:1s}
+.cap-visual .node-blink:nth-child(4){animation-delay:1.5s}
+.cap-visual .node-blink:nth-child(5){animation-delay:2s}
+@keyframes capBlink{0%,100%{opacity:.35}50%{opacity:1}}
+.cap-visual .draw{stroke-dasharray:220;stroke-dashoffset:220;animation:drawIn 6s var(--ease-io) infinite}
+@keyframes drawIn{0%{stroke-dashoffset:220}40%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-220}}
+.cap-visual .orbit-dot{transform-origin:center;animation:spin 5.5s linear infinite}
+.cap-visual .orbit-dot-2{transform-origin:center;animation:spinRev 9s linear infinite}
+
+/* ---------- how it works ---------- */
+
+.how{position:relative;background:linear-gradient(180deg,transparent,rgba(7,19,38,.55) 40%,transparent)}
+.timeline{position:relative;margin-top:clamp(50px,6vw,80px)}
+.tl-track{
+  position:absolute;
+  left:12.5%;right:12.5%;
+  top:9px;
+  height:1px;
+  background:rgba(148,169,200,.15);
+  overflow:hidden;
+}
+.tl-track::before{
+  content:"";
+  position:absolute;inset:0;
+  background:repeating-linear-gradient(90deg,rgba(148,169,200,.14) 0 2px,transparent 2px 9px);
+  opacity:.6;
+}
+.tl-progress{
+  position:absolute;top:0;left:0;height:1px;width:100%;
+  background:linear-gradient(90deg,var(--blue),var(--electric) 40%,var(--cyan));
+  transform:scaleX(0);
+  transform-origin:left;
+  box-shadow:0 0 14px rgba(0,212,255,.65);
+}
+.tl-steps{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(18px,2.4vw,36px);
+}
+.tl-step{position:relative;padding-top:44px}
+.tl-node{
+  position:absolute;
+  top:0;left:0;
+  width:19px;height:19px;
+  border-radius:50%;
+  border:1px solid rgba(37,139,255,.4);
+  background:#071326;
+  display:grid;place-items:center;
+  transition:border-color .5s,box-shadow .5s,background .5s;
+}
+.tl-node::after{
+  content:"";
+  width:5px;height:5px;border-radius:50%;
+  background:rgba(148,169,200,.5);
+  transition:background .5s,box-shadow .5s;
+}
+.tl-step.is-live .tl-node{border-color:rgba(0,212,255,.7);box-shadow:0 0 24px rgba(0,212,255,.3);background:#08182d}
+.tl-step.is-live .tl-node::after{background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+
+.tl-num{
+  font-family:var(--font-serif);
+  font-style:italic;
+  font-size:clamp(42px,4.2vw,64px);
+  line-height:.85;
+  letter-spacing:-.03em;
+  color:rgba(245,248,255,.2);
+  display:block;
+  margin-bottom:18px;
+  transition:color .5s;
+}
+.tl-step.is-live .tl-num{color:rgba(160,215,255,.75)}
+.tl-step h3{font-size:clamp(19px,1.7vw,23px);font-weight:500;letter-spacing:-.025em;margin-bottom:10px}
+.tl-step p{font-size:14px;line-height:1.65;color:var(--muted);max-width:24ch}
+.tl-step__meta{
+  display:block;
+  margin-top:20px;
+  font-family:var(--font-mono);
+  font-size:8px;letter-spacing:.22em;
+  color:#5e7898;
+}
+
+/* ---------- technology ---------- */
+
+.tech{position:relative;overflow:hidden}
+.tech::before{
+  content:"";
+  position:absolute;
+  right:-10%;top:10%;
+  width:700px;height:700px;
+  background:radial-gradient(circle,rgba(0,212,255,.055),transparent 65%);
+  pointer-events:none;
+}
+
+.tech-grid{
+  display:grid;
+  grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+  gap:clamp(34px,5vw,80px);
+  align-items:center;
+}
+
+.tech-list{display:flex;flex-direction:column;margin-top:6px}
+.tech-item{
+  position:relative;
+  display:grid;
+  grid-template-columns:30px minmax(0,1fr);
+  gap:14px;
+  padding:16px 10px 16px 16px;
+  text-align:left;
+  width:100%;
+  border-top:1px solid rgba(148,169,200,.1);
+  cursor:pointer;
+  transition:background .4s,border-color .4s;
+}
+.tech-list .tech-item:last-child{border-bottom:1px solid rgba(148,169,200,.1)}
+.tech-item__idx{font-family:var(--font-mono);font-size:9px;letter-spacing:.1em;color:#5d7899;padding-top:3px;transition:color .4s}
+.tech-item__body h3{font-size:14.5px;font-weight:500;letter-spacing:-.01em;color:rgba(245,248,255,.72);transition:color .4s}
+.tech-item__body p{
+  font-size:12.8px;line-height:1.6;color:#7d93b1;
+  max-height:0;overflow:hidden;opacity:0;
+  transition:max-height .55s var(--ease),opacity .45s,margin .55s var(--ease);
+}
+.tech-item:hover,.tech-item.is-active{background:linear-gradient(90deg,rgba(37,139,255,.075),transparent 80%)}
+.tech-item:hover .tech-item__body h3,.tech-item.is-active .tech-item__body h3{color:#fff}
+.tech-item:hover .tech-item__idx,.tech-item.is-active .tech-item__idx{color:var(--cyan)}
+.tech-item.is-active .tech-item__body p{max-height:90px;opacity:1;margin-top:5px}
+.tech-item.is-active{box-shadow:inset 2px 0 0 rgba(0,212,255,.55)}
+
+.tech-visual{position:relative;width:100%;max-width:610px;margin-inline:auto;aspect-ratio:1/1}
+.tech-core-glow{
+  position:absolute;
+  left:50%;top:50%;
+  width:46%;height:46%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  pointer-events:none;
+  background:radial-gradient(circle,rgba(120,225,255,.28) 0%,rgba(37,139,255,.2) 35%,rgba(23,105,255,.07) 58%,transparent 72%);
+  filter:blur(8px);
+  animation:techHalo 5.5s var(--ease-io) infinite;
+}
+@keyframes techHalo{0%,100%{opacity:.65;transform:translate(-50%,-50%) scale(.94)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}}
+.tech-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tech-svg path:not([fill]),.tech-svg circle:not([fill]){fill:none}
+.tech-svg .orbit{transform-origin:300px 300px;animation:spin 90s linear infinite}
+.tech-svg .orbit-rev{transform-origin:300px 300px;animation:spinRev 140s linear infinite}
+.tech-svg .core-glow{transform-origin:300px 300px;animation:corePulse 4.5s var(--ease-io) infinite}
+@keyframes corePulse{0%,100%{transform:scale(.92);opacity:.55}50%{transform:scale(1.06);opacity:.95}}
+.tech-svg .link{fill:none;stroke:rgba(94,150,214,.22);stroke-width:1;transition:stroke .5s,stroke-width .5s,filter .5s}
+.tech-svg .link.is-active{stroke:rgba(0,212,255,.85);stroke-width:1.4;filter:drop-shadow(0 0 6px rgba(0,212,255,.7))}
+.tech-svg .link-dash{fill:none;stroke:rgba(37,139,255,.4);stroke-width:1;stroke-dasharray:2 12;animation:dashMove 12s linear infinite}
+.tech-svg .flow-dot{fill:#9be9ff}
+.tech-svg .ring{fill:none;stroke:rgba(148,169,200,.13)}
+.tech-svg .ring-dash{fill:none;stroke:rgba(94,150,214,.2);stroke-dasharray:1 7}
+.tech-svg .tick{stroke:rgba(148,169,200,.28);stroke-width:1}
+
+.tech-chip{
+  position:absolute;
+  transform:translate(-50%,-50%);
+  display:flex;
+  align-items:center;
+  gap:7px;
+  padding:8px 12px;
+  border-radius:999px;
+  border:1px solid rgba(148,169,200,.18);
+  background:rgba(6,18,34,.78);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  font-family:var(--font-mono);
+  font-size:8.5px;
+  letter-spacing:.14em;
+  color:#93aecb;
+  text-transform:uppercase;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:border-color .45s,color .45s,background .45s,box-shadow .45s;
+}
+.tech-chip i{width:4px;height:4px;border-radius:50%;background:#5b7fa8;transition:background .45s,box-shadow .45s}
+.tech-chip:hover,.tech-chip.is-active{
+  border-color:rgba(0,212,255,.5);
+  color:#eaf8ff;
+  background:rgba(9,32,58,.92);
+  box-shadow:0 0 30px -8px rgba(0,212,255,.5);
+}
+.tech-chip.is-active i{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+.tech-chip--core{
+  padding:10px 16px;
+  font-size:9px;
+  letter-spacing:.18em;
+  color:#dff4ff;
+  border-color:rgba(37,139,255,.5);
+  background:rgba(15,44,82,.85);
+  box-shadow:0 0 40px -10px rgba(37,139,255,.7);
+}
+.tech-chip--core i{background:var(--electric);box-shadow:0 0 10px var(--electric)}
+
+.tech-legend{
+  position:absolute;
+  left:0;bottom:-6px;
+  display:flex;align-items:center;gap:14px;
+  font-family:var(--font-mono);font-size:7.5px;letter-spacing:.16em;color:#5b7696;
+  text-transform:uppercase;
+}
+.tech-legend span{display:flex;align-items:center;gap:6px}
+.tech-legend i{width:14px;height:1px;background:rgba(0,212,255,.5)}
+
+/* ---------- solutions ---------- */
+
+.solutions{position:relative;background:linear-gradient(180deg,transparent,rgba(6,17,33,.45) 35%,transparent)}
+.sol-wrap{border-top:1px solid var(--line);margin-top:clamp(10px,2vw,20px)}
+.sol-tabs{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  border-bottom:1px solid var(--line);
+}
+.sol-tab{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:20px 18px;
+  text-align:left;
+  font-size:13.5px;
+  color:#8298b6;
+  transition:color .4s,background .4s;
+}
+.sol-tab span:first-child{display:flex;align-items:center;gap:10px;min-width:0}
+.sol-tab i{font-family:var(--font-mono);font-style:normal;font-size:8px;letter-spacing:.14em;color:#587494;transition:color .4s}
+.sol-tab svg{width:12px;height:12px;opacity:0;transform:translateX(-4px);transition:.4s var(--ease);flex:none}
+.sol-tab::after{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:-1px;height:1px;
+  background:linear-gradient(90deg,var(--electric),var(--cyan));
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .6s var(--ease);
+  box-shadow:0 0 18px rgba(0,212,255,.6);
+}
+.sol-tab:hover{color:#dcecff;background:rgba(37,139,255,.04)}
+.sol-tab:hover i{color:#8fc6ee}
+.sol-tab.is-active{color:#fff;background:rgba(37,139,255,.06)}
+.sol-tab.is-active i{color:var(--cyan)}
+.sol-tab.is-active svg{opacity:.8;transform:none}
+.sol-tab.is-active::after{transform:scaleX(1)}
+
+.sol-panels{position:relative;padding-top:clamp(30px,4vw,52px)}
+.sol-panel{display:none;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(30px,5vw,80px);align-items:center}
+.sol-panel.is-active{display:grid;animation:solIn .8s var(--ease) both}
+@keyframes solIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sol-panel__eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.sol-panel__eyebrow i{width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.sol-panel h3{font-size:clamp(26px,3vw,38px);font-weight:500;letter-spacing:-.035em;line-height:1.06;margin-bottom:16px;max-width:22ch}
+.sol-panel p{font-size:15px;line-height:1.7;color:var(--muted);max-width:52ch}
+.sol-points{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin-top:26px}
+.sol-points li{display:flex;align-items:center;gap:9px;font-size:12.8px;color:#b7c9de}
+.sol-points li::before{content:"";width:4px;height:4px;background:rgba(0,212,255,.8);flex:none;transform:rotate(45deg)}
+
+.sol-metric{
+  position:relative;
+  padding:32px;
+  border-radius:20px;
+  border:1px solid var(--line);
+  background:
+    radial-gradient(120% 120% at 80% 10%,rgba(23,105,255,.16),transparent 60%),
+    linear-gradient(160deg,rgba(11,29,55,.6),rgba(5,14,28,.7));
+  overflow:hidden;
+  min-height:260px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+}
+.sol-metric::before{
+  content:"";
+  position:absolute;
+  right:-30%;top:-30%;
+  width:340px;height:340px;
+  border-radius:50%;
+  border:1px solid rgba(37,139,255,.2);
+  box-shadow:0 0 0 34px rgba(37,139,255,.04),0 0 0 68px rgba(37,139,255,.025);
+}
+.sol-metric::after{
+  content:"";
+  position:absolute;
+  right:8%;top:8%;
+  width:8px;height:8px;border-radius:50%;
+  background:var(--cyan);
+  box-shadow:0 0 16px var(--cyan);
+}
+.sol-metric__value{
+  position:relative;
+  font-family:var(--font-serif);
+  font-size:clamp(64px,7vw,92px);
+  line-height:.9;
+  letter-spacing:-.04em;
+  background:linear-gradient(160deg,#eaf6ff,#7cc9ff 55%,#258BFF);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+}
+.sol-metric__label{
+  position:relative;
+  margin-top:14px;
+  font-family:var(--font-mono);
+  font-size:8.5px;letter-spacing:.18em;
+  text-transform:uppercase;
+  color:#8ba5c3;
+  max-width:34ch;
+  letter-spacing:.14em;
+  line-height:1.8;
+}
+.sol-metric__bar{position:relative;height:1px;margin-top:22px;background:rgba(148,169,200,.14);overflow:hidden}
+.sol-metric__bar span{position:absolute;inset:0;background:linear-gradient(90deg,var(--electric),var(--cyan));transform-origin:left;animation:solBar 2.4s var(--ease-io) infinite alternate}
+@keyframes solBar{from{transform:scaleX(.3)}to{transform:scaleX(1)}}
+
+/* ---------- about ---------- */
+
+.about{padding-block:clamp(80px,9vw,140px)}
+.about-grid{
+  display:grid;
+  grid-template-columns:minmax(0,.48fr) minmax(0,1fr);
+  gap:clamp(30px,5vw,80px);
+  padding-top:clamp(28px,4vw,44px);
+  border-top:1px solid var(--line);
+}
+.about-left{display:flex;flex-direction:column;gap:26px}
+.about-mark{width:46px;height:46px;color:#5c9fe0}
+.about-mark svg{width:100%;height:100%}
+.about-statement{
+  font-size:clamp(24px,2.9vw,38px);
+  line-height:1.24;
+  letter-spacing:-.03em;
+  font-weight:400;
+  max-width:24ch;
+}
+.about-statement em{font-family:var(--font-serif);font-style:italic;color:#b9dcff;letter-spacing:-.01em}
+.about-body{max-width:54ch;margin-top:22px;font-size:15px;line-height:1.72;color:var(--muted)}
+.about-stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(16px,3vw,40px);
+  margin-top:clamp(38px,5vw,58px);
+  padding-top:clamp(26px,3vw,34px);
+  border-top:1px solid var(--line);
+}
+.about-stat__value{
+  font-family:var(--font-serif);
+  font-size:clamp(38px,3.8vw,54px);
+  line-height:1;
+  letter-spacing:-.03em;
+  color:#e8f5ff;
+  display:flex;
+  align-items:baseline;
+  gap:2px;
+}
+.about-stat__value small{font-family:var(--font-mono);font-size:11px;letter-spacing:.05em;color:#6c8bae}
+.about-stat__label{
+  margin-top:9px;
+  font-family:var(--font-mono);
+  font-size:8px;letter-spacing:.18em;
+  text-transform:uppercase;
+  color:#6f87a6;
+  line-height:1.7;
+}
+
+/* ---------- final CTA ---------- */
+
+.cta{
+  position:relative;
+  min-height:min(100vh,940px);
+  min-height:min(100svh,940px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  overflow:hidden;
+  padding-block:clamp(110px,14vh,180px);
+  isolation:isolate;
+  border-top:1px solid rgba(148,169,200,.07);
+}
+.cta-canvas{position:absolute;inset:0;z-index:0;width:100%;height:100%;opacity:1}
+.cta-scrim{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 56% 50% at 50% 46%,rgba(3,7,18,.56),rgba(3,7,18,.26) 55%,transparent 78%),
+    linear-gradient(180deg,rgba(3,7,18,.9),transparent 30%,transparent 68%,var(--bg) 100%);
+}
+.cta-inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;max-width:1000px;isolation:isolate}
+.cta-inner::before{
+  content:"";
+  position:absolute;z-index:-1;
+  inset:-6% -10%;
+  background:radial-gradient(ellipse at 50% 48%,rgba(3,7,18,.55),rgba(3,7,18,.3) 55%,transparent 76%);
+  filter:blur(18px);
+  pointer-events:none;
+}
+.cta .kicker{color:#9bb6d6}
+.cta .kicker::before{background:linear-gradient(90deg,var(--cyan),transparent)}
+.cta-title{
+  font-size:clamp(36px,5vw,72px);
+  line-height:1.0;
+  letter-spacing:-.045em;
+  font-weight:500;
+  margin:26px 0 22px;
+  text-wrap:balance;
+  text-shadow:0 2px 40px rgba(3,7,18,.8);
+}
+.cta-title .serif{display:inline-block;font-size:1.03em;padding-bottom:.06em}
+.cta-sub{
+  font-size:clamp(15px,1.2vw,17.5px);
+  color:#dbe9f8;
+  margin-bottom:36px;
+  max-width:44ch;
+  text-shadow:0 2px 18px rgba(3,7,18,.95),0 0 44px rgba(3,7,18,.85);
+}
+.cta .btn--primary{
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 20px 60px -18px rgba(37,139,255,.9),0 0 0 1px rgba(120,190,255,.2);
+}
+.cta-note{
+  margin-top:26px;
+  font-family:var(--font-mono);
+  font-size:8px;letter-spacing:.24em;
+  color:#8fa9c7;
+  text-transform:uppercase;
+  text-shadow:0 1px 12px rgba(3,7,18,.95);
+}
+
+/* ---------- footer ---------- */
+
+.footer{
+  position:relative;
+  background:linear-gradient(180deg,#040c18,#030712);
+  border-top:1px solid rgba(148,169,200,.1);
+  padding-top:clamp(54px,6vw,76px);
+  overflow:hidden;
+  z-index:1;
+}
+.footer__main{
+  display:grid;
+  grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,.6fr));
+  gap:clamp(30px,4vw,64px);
+  padding-bottom:clamp(44px,5vw,64px);
+}
+.footer__brand{max-width:340px}
+.footer__brand .brand{margin-bottom:20px}
+.footer__desc{font-size:13.5px;line-height:1.7;color:#8ba1bd;max-width:34ch}
+.footer__status{
+  display:inline-flex;align-items:center;gap:8px;
+  margin-top:22px;
+  font-family:var(--font-mono);font-size:8px;letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#7f9abc;
+  padding:6px 10px;
+  border:1px solid rgba(148,169,200,.14);
+  border-radius:999px;
+}
+.footer__status i{width:4px;height:4px;border-radius:50%;background:#22d3a6;box-shadow:0 0 8px rgba(34,211,166,.8)}
+
+.footer__col h4{
+  font-family:var(--font-mono);
+  font-size:8.5px;letter-spacing:.22em;
+  text-transform:uppercase;
+  color:#647f9f;
+  margin:6px 0 18px;
+  font-weight:400;
+}
+.footer__col ul{display:flex;flex-direction:column;gap:11px}
+.footer-link{
+  font-size:13px;
+  color:#a5b9d1;
+  transition:color .3s,padding-left .3s var(--ease);
+  text-align:left;
+  display:inline-block;
+  cursor:pointer;
+}
+.footer-link:hover{color:#fff;padding-left:3px}
+
+.footer__bottom{
+  border-top:1px solid rgba(148,169,200,.09);
+  padding-block:22px calc(22px + env(safe-area-inset-bottom));
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.footer__copy{font-size:11.5px;color:#637d9b;letter-spacing:.01em}
+.footer__legal{display:flex;gap:18px;flex-wrap:wrap}
+.footer__legal a{font-size:11.5px;color:#637d9b;transition:color .3s}
+.footer__legal a:hover{color:#c5d9ee}
+.footer__socials{display:flex;gap:8px}
+.social{
+  width:34px;height:34px;
+  display:grid;place-items:center;
+  border-radius:50%;
+  border:1px solid rgba(148,169,200,.15);
+  color:#8fa8c5;
+  transition:color .35s,border-color .35s,background .35s,transform .35s var(--ease);
+}
+.social:hover{color:#fff;border-color:rgba(37,139,255,.5);background:rgba(37,139,255,.1);transform:translateY(-2px)}
+.social svg{width:14px;height:14px}
+
+.footer__wordmark{
+  position:relative;
+  margin-top:clamp(10px,2vw,30px);
+  line-height:.72;
+  overflow:hidden;
+  pointer-events:none;
+  user-select:none;
+  text-align:center;
+}
+.footer__wordmark span{
+  display:block;
+  font-size:clamp(90px,20vw,290px);
+  font-weight:600;
+  letter-spacing:.02em;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(148,169,200,.09);
+  transform:translateY(14%);
+}
+
+/* ---------- modal ---------- */
+
+.modal{
+  position:fixed;
+  inset:0;
+  z-index:300;
+  display:grid;
+  place-items:center;
+  padding:20px;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .45s var(--ease),visibility .45s;
+}
+.modal.is-open{opacity:1;visibility:visible}
+.modal__backdrop{
+  position:absolute;inset:0;
+  background:rgba(2,5,12,.72);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+}
+.modal__card{
+  position:relative;
+  width:min(460px,100%);
+  border-radius:20px;
+  padding:clamp(26px,4vw,38px);
+  background:linear-gradient(160deg,rgba(12,32,60,.96),rgba(4,12,24,.98));
+  border:1px solid rgba(37,139,255,.28);
+  box-shadow:0 60px 140px -50px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.06),0 0 80px -40px rgba(37,139,255,.5);
+  transform:translateY(16px) scale(.98);
+  transition:transform .5s var(--ease);
+  max-height:calc(100svh - 40px);
+  overflow-y:auto;
+}
+.modal.is-open .modal__card{transform:none}
+.modal__close{
+  position:absolute;top:14px;right:14px;
+  width:32px;height:32px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  color:#93aac6;
+  border:1px solid rgba(148,169,200,.16);
+  transition:color .3s,border-color .3s,background .3s;
+  cursor:pointer;
+}
+.modal__close:hover{color:#fff;border-color:rgba(37,139,255,.5);background:rgba(37,139,255,.12)}
+.modal__kicker{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.24em;color:var(--cyan);text-transform:uppercase;margin-bottom:14px}
+.modal h2{font-size:clamp(24px,3.4vw,32px);font-weight:500;letter-spacing:-.035em;line-height:1.1;margin-bottom:12px}
+.modal__copy{font-size:13.5px;line-height:1.65;color:var(--muted);margin-bottom:24px}
+.field{margin-bottom:14px}
+.field label{display:block;font-family:var(--font-mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#7894b5;margin-bottom:7px}
+.field input{
+  width:100%;
+  height:44px;
+  padding:0 14px;
+  border-radius:9px;
+  border:1px solid rgba(148,169,200,.18);
+  background:rgba(3,10,20,.6);
+  color:var(--text);
+  font-size:13.5px;
+  transition:border-color .3s,box-shadow .3s;
+}
+.field input::placeholder{color:#587392}
+.field input:focus{outline:none;border-color:rgba(37,139,255,.65);box-shadow:0 0 0 3px rgba(37,139,255,.12)}
+.field input[aria-invalid="true"]{border-color:rgba(255,110,110,.7)}
+.modal form .btn{width:100%;margin-top:8px}
+.modal__note{margin-top:14px;font-size:11px;line-height:1.6;color:#6b85a5;text-align:center}
+.modal__success{display:none;text-align:center;padding:14px 0 4px}
+.modal__success.is-visible{display:block}
+.modal__success-icon{
+  width:52px;height:52px;margin:0 auto 18px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  border:1px solid rgba(0,212,255,.4);
+  background:rgba(0,212,255,.08);
+  color:var(--cyan);
+  box-shadow:0 0 40px -10px rgba(0,212,255,.5);
+}
+.modal__success h3{font-size:20px;font-weight:500;letter-spacing:-.02em;margin-bottom:8px}
+.modal__success p{font-size:13px;line-height:1.65;color:var(--muted);margin-bottom:18px}
+.modal__success a{color:#9fd8ff;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- reveal defaults ---------- */
+
+.split-line{display:block}
+.word{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.09em;margin-bottom:-.09em}
+.word--atomic{padding-inline:.04em;margin-inline:-.04em}
+.word__i{display:inline-block;will-change:transform}
+
+[data-reveal]{will-change:transform,opacity}
+
+/* ---------- responsive ---------- */
+
+@media (max-width:1080px){
+  .nav-links{gap:0}
+  .nav-link{padding:10px 10px;font-size:12px}
+  .hero-title{font-size:clamp(42px,6vw,80px)}
+  .eco-stage{grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr)}
+}
+
+@media (max-width:960px){
+  .nav{padding-top:calc(12px + env(safe-area-inset-top))}
+  .nav-inner{height:62px;padding:0 10px 0 16px}
+  .nav-links,.nav-actions{display:none}
+  .nav-burger{display:flex;margin-left:auto}
+  .brand__name{font-size:13px;letter-spacing:.22em}
+
+  .section-head{grid-template-columns:1fr;align-items:start;gap:22px}
+  .section-head__aside{padding-bottom:0}
+
+  .hero{
+    padding-top:0;
+    align-items:flex-end;
+    min-height:100vh;
+    min-height:100svh;
+    padding-bottom:clamp(52px,8vh,84px);
+  }
+  .hero-canvas{
+    bottom:auto;
+    height:100vh;
+    height:100svh;
+  }
+  .hero::before{
+    background:linear-gradient(180deg,
+      rgba(3,7,18,.18) 0%,
+      rgba(3,7,18,.08) 22%,
+      rgba(3,7,18,.55) 38%,
+      rgba(3,7,18,.9) 48%,
+      rgba(3,7,18,.975) 62%,
+      var(--bg) 100%);
+  }
+  .hero-inner{padding-top:max(50vh,300px);padding-top:max(50svh,300px)}
+  .hero-copy{max-width:100%}
+  .hero-title{font-size:clamp(34px,6.4vw,54px);max-width:none;margin-bottom:24px}
+  .hero .eyebrow{font-size:10px;letter-spacing:.22em;margin-bottom:18px}
+  .status-pill{margin-bottom:20px}
+  .hero-sub{font-size:14.5px;line-height:1.6;max-width:46ch;margin-bottom:26px}
+  .hero-cta{gap:10px}
+  .hero-cta .btn{height:48px}
+  .hero-foot{display:none}
+  .scroll-cue{display:none}
+
+  .feature-grid{grid-template-columns:1fr}
+  .feature-card{min-height:0;padding:26px 24px}
+  .feature-card__num{font-size:44px}
+  .feature-card h3{margin-top:26px}
+  .feature-card p{max-width:44ch}
+
+  .eco-stage{grid-template-columns:1fr;min-height:0}
+  .eco-canvas-wrap{min-height:0;height:clamp(220px,64vw,460px)}
+  .eco-canvas-wrap canvas{inset:0 0 34px 0}
+  .eco-rail{border-left:0;border-top:1px solid var(--line);padding:22px}
+  .agent-list{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .agent-btn{min-height:48px;padding:12px 12px}
+  .eco-panel{min-height:0;margin-top:14px}
+  .eco-hint{left:18px;bottom:10px;right:18px;max-width:calc(100% - 36px);font-size:10px;letter-spacing:.1em;line-height:1.4}
+
+  .cap-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .cap-card,.cap-card--wide,.cap-card--mid{grid-column:span 3}
+  .cap-card--full{grid-column:span 6;min-height:300px}
+  .cap-card--full .cap-visual{position:relative;right:auto;top:auto;transform:none;width:100%;height:120px;margin:10px 0 0}
+  .cap-card--full p{max-width:52ch}
+
+  .tl-steps{grid-template-columns:1fr;gap:32px}
+  .tl-track{
+    display:block;
+    left:9px;right:auto;top:4px;bottom:8px;
+    width:1px;height:auto;
+    background:rgba(148,169,200,.14);
+  }
+  .tl-track::before{background:repeating-linear-gradient(180deg,rgba(148,169,200,.14) 0 2px,transparent 2px 9px)}
+  .tl-progress{
+    width:1px;height:100%;
+    transform:scaleY(0);
+    transform-origin:top;
+  }
+  .tl-step{padding-top:0;padding-left:44px}
+  .tl-node{top:2px;left:0}
+  .tl-step::before{display:none}
+  .tl-num{margin-bottom:12px}
+
+  .tech-grid{grid-template-columns:1fr;gap:40px}
+  .tech-visual{max-width:560px;order:-1}
+  .tech-item__body p{display:none}
+  .tech-item.is-active .tech-item__body p{display:block}
+
+  .sol-panel{grid-template-columns:1fr;gap:28px}
+  .sol-metric{min-height:220px;max-width:420px}
+  .sol-tabs{grid-template-columns:1fr 1fr}
+  .sol-tab{padding:16px 14px;font-size:12.5px;border-bottom:1px solid var(--line)}
+  .sol-tab:nth-child(-n+2){border-bottom:1px solid var(--line)}
+
+  .about-grid{grid-template-columns:1fr;gap:30px}
+  .about-mark{display:none}
+
+  .footer__main{grid-template-columns:1fr 1fr;gap:34px}
+  .footer__brand{grid-column:span 2;max-width:none}
+
+  .footer-link{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding-block:4px}
+  .footer__col ul{gap:2px}
+  .footer__legal{gap:8px}
+  .footer__legal a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-inline:6px}
+  .social{width:44px;height:44px}
+  .tech-item{min-height:52px}
+  .tech-chip{min-height:44px;padding:11px 13px;font-size:10px;letter-spacing:.1em}
+  .tech-chip--core{min-height:46px;font-size:10px;padding:12px 15px}
+  .sol-tab{min-height:48px}
+  .kicker,.mono{font-size:10px}
+  .agent-btn__idx,.eco-panel__id,.eco-rail__head .mono,.eco-panel__pulse{font-size:10px}
+}
+
+@media (max-width:700px){
+  .cta-scrim{
+    background:
+      radial-gradient(ellipse 64% 42% at 50% 44%,rgba(3,7,18,.78),rgba(3,7,18,.42) 55%,transparent 78%),
+      linear-gradient(180deg,rgba(3,7,18,.9),transparent 26%,transparent 74%,var(--bg) 100%);
+  }
+  .diff-strip{grid-template-columns:1fr}
+  .diff-strip__cell--now::before{width:100%;height:1px;top:0;bottom:auto;left:0;background:linear-gradient(90deg,transparent,var(--electric),transparent)}
+  .cap-grid{grid-template-columns:1fr}
+  .cap-card,.cap-card--wide,.cap-card--mid,.cap-card--full{grid-column:span 1}
+  .cap-card{min-height:290px}
+  .cap-card--full .cap-visual{height:130px}
+  .tl-step{padding-left:38px;padding-bottom:8px}
+  .sol-tabs{grid-template-columns:1fr}
+  .sol-tab{border-bottom:1px solid var(--line)}
+  .sol-tab svg{opacity:.5;transform:none}
+  .sol-points{grid-template-columns:1fr}
+  .about-stats{grid-template-columns:1fr 1fr;gap:24px}
+  .media br{display:none}
+  .footer__main{grid-template-columns:1fr 1fr}
+  .footer__bottom{flex-direction:column;align-items:flex-start;gap:14px}
+  .footer__wordmark span{font-size:26vw}
+  .tech-chip{font-size:10px;padding:11px 12px;letter-spacing:.08em}
+  .tech-chip--core{font-size:10px;letter-spacing:.1em}
+  .tech-visual{aspect-ratio:auto;height:360px}
+  .tech-chip[data-layer="reasoning"]{top:4%}
+  .tech-chip[data-layer="memory"]{left:22%;top:33%}
+  .tech-chip[data-layer="tools"]{left:78%;top:33%}
+  .tech-chip[data-layer="orchestration"]{top:52%}
+  .tech-chip[data-layer="agents"]{left:27%;top:85%}
+  .tech-chip[data-layer="secure"]{left:73%;top:85%}
+  .tech-legend{display:none}
+}
+
+/* ---------- phones in landscape: two-column hero ---------- */
+@media (max-width:960px) and (min-width:640px) and (max-height:540px){
+  .eco-canvas-wrap{height:340px}
+  .hero{
+    align-items:center;
+    padding-top:calc(var(--nav-h) + 14px);
+    padding-bottom:26px;
+  }
+  .hero-inner{padding-top:0}
+  .hero-copy{max-width:min(54%,500px)}
+  .hero::before{
+    background:linear-gradient(90deg,
+      rgba(3,7,18,.97) 0%,
+      rgba(3,7,18,.93) 40%,
+      rgba(3,7,18,.55) 56%,
+      rgba(3,7,18,0) 78%),
+      linear-gradient(180deg,rgba(3,7,18,.35) 0%,transparent 30%,transparent 82%,var(--bg) 100%);
+  }
+  .status-pill{height:28px;margin-bottom:14px}
+  .hero .eyebrow{font-size:9px;letter-spacing:.2em;margin-bottom:12px}
+  .hero-title{font-size:clamp(30px,4.6vw,42px);margin-bottom:16px}
+  .hero-sub{font-size:13.5px;line-height:1.55;max-width:40ch;margin-bottom:18px}
+  .hero-cta{gap:8px}
+  .hero-cta .btn{width:auto;height:44px;padding:0 18px;font-size:12.5px}
+}
+
+/* phones <=430: full-width agent rows, one per line */
+@media (max-width:430px){
+  .agent-list{display:grid;grid-template-columns:1fr;gap:4px}
+  .agent-btn{min-height:52px;padding:14px 15px;font-size:13.5px}
+  .agent-btn:hover,.agent-btn.is-active{padding-left:17px}
+}
+
+@media (max-width:420px){
+  .hero-title{font-size:clamp(28px,8.8vw,38px);letter-spacing:-.04em;text-wrap:balance}
+  .hero-sub{font-size:14.5px}
+  .hero-cta .btn{width:100%}
+  .status-pill{margin-bottom:22px}
+  .feature-card__glyph{width:36px;height:36px}
+  .agent-list{grid-template-columns:1fr}
+  .eco-canvas-wrap{min-height:0;height:clamp(220px,64vw,280px)}
+  .about-stats{grid-template-columns:1fr}
+  .sol-panel h3{font-size:24px}
+  .cta-title{font-size:clamp(29px,8vw,38px);letter-spacing:-.04em}
+  .cta-sub{font-size:14.5px;max-width:34ch;text-shadow:0 1px 20px rgba(3,7,18,.9)}
+  .cta-note{font-size:7px;letter-spacing:.14em;line-height:2.1}
+}
+
+/* ---------- reduced motion ---------- */
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    scroll-behavior:auto !important;
+  }
+  .intro{display:none}
+  .hero-canvas{opacity:1 !important}
+  .status-pill__dot::after{display:none}
+  .word__i{transform:none !important}
+}
+
+
+/* ---------- WebGL fallbacks ---------- */
+
+body.no-webgl .hero-fallback{opacity:1}
+body.no-webgl .eco-canvas-wrap{
+  background:
+    radial-gradient(38% 42% at 50% 48%,rgba(37,139,255,.3),rgba(23,105,255,.1) 55%,transparent 72%),
+    radial-gradient(16% 18% at 50% 48%,rgba(150,225,255,.4),transparent 70%);
+}
+body.no-webgl .eco-hint{display:none}
+body.no-webgl .cta{
+  background:radial-gradient(46% 50% at 50% 48%,rgba(37,139,255,.3),rgba(23,105,255,.08) 45%,transparent 70%);
+}
+body.no-webgl .cta-canvas{display:none}
+
+/* ---------- technology composition pass (desktop) ---------- */
+
+.tech-grid{align-items:start}
+
+@media (min-width:961px){
+  .tech-grid{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
+  .tech .section-head{margin-bottom:clamp(40px,4.4vw,66px)}
+  .tech-visual{
+    max-width:min(100%,700px);
+    margin-top:calc(-1 * clamp(8px,1.7vw,26px));
+    container-type:inline-size;
+  }
+  .tech-chip{
+    font-size:clamp(11px,2.35cqw,14px);
+    padding:.62em .95em;
+    gap:.5em;
+    letter-spacing:.1em;
+    color:#a7c1dc;
+    border-color:rgba(148,169,200,.26);
+    background:rgba(6,20,38,.84);
+  }
+  .tech-chip i{width:5px;height:5px}
+  .tech-chip--core{
+    font-size:clamp(11.5px,2.45cqw,14.5px);
+    padding:.7em 1.15em;
+    letter-spacing:.12em;
+  }
+  .tech-legend{font-size:8.5px;letter-spacing:.15em;color:#64809f}
+}
+
+@media (max-width:960px){
+  .tech-chip[data-layer="memory"]{left:9%}
+  .tech-chip[data-layer="tools"]{left:91%}
+  .tech-chip[data-layer="agents"]{left:24%;top:86%}
+  .tech-chip[data-layer="secure"]{left:76%;top:86%}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#platform">Skip to content</a>
+
+<!-- ======================= INTRO / LOADER ======================= -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__inner">
+    <div class="intro__mark">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M20 2.8 35 11.4v17.2L20 37.2 5 28.6V11.4Z" stroke="currentColor" stroke-opacity=".45" stroke-width="1.1"/>
+        <path d="M20 8.4 30.2 14.3v11.4L20 31.6l-10.2-5.9V14.3Z" stroke="currentColor" stroke-opacity=".8" stroke-width=".9"/>
+        <ellipse cx="20" cy="20" rx="12" ry="4.6" transform="rotate(-28 20 20)" stroke="currentColor" stroke-opacity=".65" stroke-width=".9"/>
+        <circle cx="20" cy="20" r="2.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="intro__bar"><span></span></div>
+    <div class="intro__label">Initialising intelligence</div>
+  </div>
+</div>
+
+<!-- ======================= NAVIGATION ======================= -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="NOETIC — home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <path d="M20 2.8 35 11.4v17.2L20 37.2 5 28.6V11.4Z" stroke="currentColor" stroke-opacity=".42" stroke-width="1.1"/>
+          <path d="M20 8.4 30.2 14.3v11.4L20 31.6l-10.2-5.9V14.3Z" stroke="currentColor" stroke-opacity=".85" stroke-width=".9"/>
+          <ellipse cx="20" cy="20" rx="12.2" ry="4.6" transform="rotate(-28 20 20)" stroke="currentColor" stroke-opacity=".6" stroke-width=".9"/>
+          <circle cx="20" cy="20" r="2.5" fill="currentColor"/>
+          <circle cx="29.8" cy="13.1" r="1.5" fill="#00D4FF"/>
+        </svg>
+      </span>
+      <span class="brand__name">NOETIC<span class="brand__sub">Intelligence Systems</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="#platform" data-nav="platform">Platform</a>
+      <a class="nav-link" href="#capabilities" data-nav="capabilities">Capabilities</a>
+      <a class="nav-link" href="#technology" data-nav="technology">Technology</a>
+      <a class="nav-link" href="#solutions" data-nav="solutions">Solutions</a>
+      <a class="nav-link" href="#about" data-nav="about">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="nav-signin" type="button" data-open-access="signin">Sign In</button>
+      <button class="btn btn--primary btn--sm" type="button" data-open-access="request">Get Started</button>
+    </div>
+
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <p class="mobile-menu__label">Navigation</p>
+  <a class="mm-link" href="#platform"><i>01</i>Platform</a>
+  <a class="mm-link" href="#capabilities"><i>02</i>Capabilities</a>
+  <a class="mm-link" href="#technology"><i>03</i>Technology</a>
+  <a class="mm-link" href="#solutions"><i>04</i>Solutions</a>
+  <a class="mm-link" href="#about"><i>05</i>About</a>
+  <div class="mobile-menu__actions">
+    <button class="btn btn--ghost" type="button" data-open-access="signin">Sign In</button>
+    <button class="btn btn--primary" type="button" data-open-access="request">Get Started</button>
+  </div>
+  <p class="mobile-menu__meta">NOETIC / SAN FRANCISCO — LONDON</p>
+</div>
+
+<main id="main">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top">
+    <div class="hero-canvas" id="heroCanvasWrap">
+      <canvas id="heroScene" aria-hidden="true"></canvas>
+      <div class="hero-fallback" aria-hidden="true"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span class="status-pill__text">AI SYSTEMS ONLINE</span>
+        </div>
+        <p class="eyebrow" data-hero="eyebrow">THE NEXT EVOLUTION OF INTELLIGENCE</p>
+        <h1 class="hero-title" data-hero="title" data-split>Intelligence That<br><span class="serif"><span class="grad">Moves Beyond Thinking.</span></span></h1>
+        <p class="hero-sub" data-hero="sub">Meet the next generation of Agentic AI. Intelligent autonomous agents that understand, reason, plan, and execute complex tasks to move your world forward.</p>
+        <div class="hero-cta" data-hero="cta">
+          <a class="btn btn--primary btn--lg magnetic" href="#platform">
+            Explore the Intelligence
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost btn--lg magnetic" href="#how-it-works">Discover How It Works</a>
+        </div>
+        <div class="hero-foot" data-hero="foot">
+          <span class="hero-foot__item">Autonomous by design</span>
+          <span class="hero-foot__item">Enterprise grade</span>
+          <span class="hero-foot__item">Human in command</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">
+      <span class="scroll-cue__txt">SCROLL</span>
+      <span class="scroll-cue__line"></span>
+    </div>
+  </section>
+
+  <!-- ======================= INTRODUCTION ======================= -->
+  <section class="section intro-section" id="platform">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">01 — The Platform</p>
+          <h2 class="h2" data-split>Not Just AI. An Entire Workforce of <span class="serif grad">Intelligence.</span></h2>
+        </div>
+        <div class="section-head__aside">
+          <p class="lead" data-reveal>Chatbots answer questions. Agents take responsibility for outcomes. NOETIC composes specialised intelligences that hold context, exercise judgement, and carry work through to completion — while you stay in command of the result.</p>
+          <p class="mono" data-reveal>A new operating layer for knowledge work</p>
+        </div>
+      </div>
+
+      <div class="diff-strip" data-reveal>
+        <div class="diff-strip__cell">
+          <span class="mono">Conventional assistants</span>
+          <strong>Respond, then stop.</strong>
+          <p>Single-turn answers, no persistent state, no authority to act across your systems.</p>
+        </div>
+        <div class="diff-strip__cell diff-strip__cell--now">
+          <span class="mono">Agentic intelligence</span>
+          <strong>Understand, decide, and finish.</strong>
+          <p>Goal-directed agents with memory, tools, and accountability for the work they deliver.</p>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card tilt" data-reveal data-spot>
+          <div class="feature-card__top">
+            <span class="feature-card__num">01</span>
+            <span class="feature-card__glyph" aria-hidden="true">
+              <svg viewBox="0 0 44 44" fill="none">
+                <circle cx="22" cy="22" r="17" stroke="currentColor" stroke-opacity=".35"/>
+                <circle cx="22" cy="22" r="10.5" stroke="currentColor" stroke-opacity=".55" class="spin-slow" stroke-dasharray="2 4"/>
+                <circle cx="22" cy="22" r="4" stroke="currentColor" stroke-opacity=".9"/>
+                <circle cx="22" cy="22" r="1.6" fill="currentColor"/>
+                <circle cx="34" cy="13" r="1.6" fill="#00D4FF"/>
+              </svg>
+            </span>
+          </div>
+          <h3>Understand</h3>
+          <p>AI agents understand instructions, context, and complex objectives.</p>
+          <span class="feature-card__line" aria-hidden="true"></span>
+        </article>
+
+        <article class="feature-card tilt" data-reveal data-spot>
+          <div class="feature-card__top">
+            <span class="feature-card__num">02</span>
+            <span class="feature-card__glyph" aria-hidden="true">
+              <svg viewBox="0 0 44 44" fill="none">
+                <path d="M22 36V22M22 22 10 11M22 22l12-11" stroke="currentColor" stroke-opacity=".6"/>
+                <circle cx="22" cy="36" r="2" fill="currentColor"/>
+                <circle cx="22" cy="22" r="2.6" stroke="currentColor"/>
+                <circle cx="10" cy="11" r="2" stroke="currentColor"/>
+                <circle cx="34" cy="11" r="2" stroke="currentColor"/>
+              </svg>
+            </span>
+          </div>
+          <h3>Reason</h3>
+          <p>Agents independently analyze information, evaluate options, and make decisions.</p>
+          <span class="feature-card__line" aria-hidden="true"></span>
+        </article>
+
+        <article class="feature-card tilt" data-reveal data-spot>
+          <div class="feature-card__top">
+            <span class="feature-card__num">03</span>
+            <span class="feature-card__glyph" aria-hidden="true">
+              <svg viewBox="0 0 44 44" fill="none">
+                <rect x="7" y="7" width="30" height="30" rx="8" stroke="currentColor" stroke-opacity=".35"/>
+                <path d="M15 22h14M24 16l6 6-6 6" stroke="currentColor" stroke-opacity=".9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </div>
+          <h3>Execute</h3>
+          <p>Agents interact with tools, complete workflows, and accomplish real-world tasks.</p>
+          <span class="feature-card__line" aria-hidden="true"></span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= AGENT ECOSYSTEM ======================= -->
+  <section class="section ecosystem" id="ecosystem">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">02 — The Ecosystem</p>
+          <h2 class="h2" data-split>One Intelligence. <span class="serif grad">Infinite Possibilities.</span></h2>
+        </div>
+        <div class="section-head__aside">
+          <p class="lead" data-reveal>A single reasoning core, surrounded by specialists. Each agent brings its own tools, memory, and craft — coordinated in real time, accountable to one objective.</p>
+          <p class="mono" data-reveal>Live orchestration map / six agent domains</p>
+        </div>
+      </div>
+
+      <div class="eco-stage" data-reveal>
+        <div class="eco-canvas-wrap" id="ecoCanvasWrap">
+          <canvas id="ecoScene" aria-hidden="true"></canvas>
+          <p class="eco-hint">Hover or select a node to inspect the agent</p>
+        </div>
+
+        <aside class="eco-rail" aria-label="Agent ecosystem">
+          <div class="eco-rail__head">
+            <span class="mono">Agent mesh</span>
+            <span class="mono" style="letter-spacing:.12em">06 / ACTIVE</span>
+          </div>
+
+          <div class="agent-list" id="agentList">
+            <button class="agent-btn is-active" type="button" data-agent="0">
+              <span class="agent-btn__idx">01</span><span>Research Agent</span>
+              <svg class="agent-btn__arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+            </button>
+            <button class="agent-btn" type="button" data-agent="1">
+              <span class="agent-btn__idx">02</span><span>Coding Agent</span>
+              <svg class="agent-btn__arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+            </button>
+            <button class="agent-btn" type="button" data-agent="2">
+              <span class="agent-btn__idx">03</span><span>Data Agent</span>
+              <svg class="agent-btn__arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+            </button>
+            <button class="agent-btn" type="button" data-agent="3">
+              <span class="agent-btn__idx">04</span><span>Automation Agent</span>
+              <svg class="agent-btn__arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+            </button>
+            <button class="agent-btn" type="button" data-agent="4">
+              <span class="agent-btn__idx">05</span><span>Creative Agent</span>
+              <svg class="agent-btn__arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+            </button>
+            <button class="agent-btn" type="button" data-agent="5">
+              <span class="agent-btn__idx">06</span><span>Business Agent</span>
+              <svg class="agent-btn__arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+
+          <div class="eco-panel" id="ecoPanel" aria-live="polite">
+            <div class="eco-panel__head">
+              <span class="eco-panel__id" id="ecoPanelId">AGENT / 01</span>
+              <span class="eco-panel__pulse"><i></i>CONNECTED</span>
+            </div>
+            <h3 id="ecoPanelTitle">Research Agent</h3>
+            <p id="ecoPanelText">Scans academic, market, and internal sources, reconciles conflicting evidence, and returns a cited brief you can defend.</p>
+            <div class="eco-panel__tags" id="ecoPanelTags">
+              <span>Literature</span><span>Due diligence</span><span>Citations</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CAPABILITIES ======================= -->
+  <section class="section" id="capabilities">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">03 — Capabilities</p>
+          <h2 class="h2" data-split>Built for Work That <span class="serif grad">Cannot Wait.</span></h2>
+        </div>
+        <div class="section-head__aside">
+          <p class="lead" data-reveal>Every capability is a working system, not a demo. Agents operate inside your stack with scoped permissions, verifiable steps, and a complete audit trail.</p>
+        </div>
+      </div>
+
+      <div class="cap-grid">
+        <!-- 01 Research -->
+        <article class="cap-card cap-card--wide" data-reveal data-spot>
+          <div class="cap-top"><span class="cap-idx">01</span><span class="cap-tag">Discovery</span></div>
+          <div class="cap-visual" aria-hidden="true">
+            <svg viewBox="0 0 220 150" fill="none">
+              <defs>
+                <linearGradient id="capRadar" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#00D4FF" stop-opacity=".55"/>
+                  <stop offset="1" stop-color="#1769FF" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <circle cx="110" cy="75" r="62" stroke="rgba(148,169,200,.16)"/>
+              <circle cx="110" cy="75" r="44" stroke="rgba(148,169,200,.13)" class="dash"/>
+              <circle cx="110" cy="75" r="26" stroke="rgba(37,139,255,.4)"/>
+              <g class="sweep" style="transform-origin:110px 75px">
+                <path d="M110 75 L110 13 A62 62 0 0 1 153 29 Z" fill="url(#capRadar)"/>
+                <line x1="110" y1="75" x2="110" y2="13" stroke="#00D4FF" stroke-opacity=".8"/>
+              </g>
+              <circle cx="141" cy="52" r="2.4" fill="#00D4FF" class="pulse"/>
+              <circle cx="86" cy="97" r="2" fill="#258BFF" class="pulse pulse-2"/>
+              <circle cx="127" cy="101" r="1.8" fill="#9fe6ff" class="pulse pulse-3"/>
+              <circle cx="110" cy="75" r="3" fill="#F5F8FF"/>
+              <path d="M12 128h54M12 136h30" stroke="rgba(148,169,200,.18)"/>
+            </svg>
+          </div>
+          <h3>Autonomous Research</h3>
+          <p>Agents scan thousands of sources, synthesise conflicting evidence, and return cited findings while you sleep.</p>
+        </article>
+
+        <!-- 02 Automation -->
+        <article class="cap-card cap-card--mid" data-reveal data-spot>
+          <div class="cap-top"><span class="cap-idx">02</span><span class="cap-tag">Execution</span></div>
+          <div class="cap-visual" aria-hidden="true">
+            <svg viewBox="0 0 220 150" fill="none">
+              <path id="capLoop" d="M70 42h80a26 26 0 0 1 26 26v14a26 26 0 0 1-26 26H70a26 26 0 0 1-26-26V68a26 26 0 0 1 26-26Z" stroke="rgba(37,139,255,.5)" stroke-width="1.2" class="flow"/>
+              <circle cx="70" cy="42" r="4" fill="#0A1930" stroke="#00D4FF"/>
+              <circle cx="150" cy="42" r="4" fill="#0A1930" stroke="#258BFF"/>
+              <circle cx="150" cy="108" r="4" fill="#0A1930" stroke="#258BFF"/>
+              <circle cx="70" cy="108" r="4" fill="#0A1930" stroke="#00D4FF"/>
+              <path d="M103 68l-9 7 9 7M117 68l9 7-9 7" stroke="rgba(245,248,255,.6)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle r="3" fill="#00D4FF">
+                <animateMotion dur="6s" repeatCount="indefinite" path="M70 42h80a26 26 0 0 1 26 26v14a26 26 0 0 1-26 26H70a26 26 0 0 1-26-26V68a26 26 0 0 1 26-26Z"/>
+              </circle>
+            </svg>
+          </div>
+          <h3>Intelligent Automation</h3>
+          <p>Turn intent into reliable execution. Agents operate your tools, reconcile exceptions, and keep processes moving.</p>
+        </article>
+
+        <!-- 03 Collaboration -->
+        <article class="cap-card" data-reveal data-spot>
+          <div class="cap-top"><span class="cap-idx">03</span><span class="cap-tag">Coordination</span></div>
+          <div class="cap-visual" aria-hidden="true">
+            <svg viewBox="0 0 200 150" fill="none">
+              <path d="M100 75 48 40M100 75l52-35M100 75 40 108M100 75l60 33M100 75V22" stroke="rgba(37,139,255,.28)" stroke-dasharray="2 4"/>
+              <circle cx="100" cy="75" r="9" stroke="#00D4FF" stroke-opacity=".8"/>
+              <circle cx="100" cy="75" r="3" fill="#00D4FF"/>
+              <g fill="#0A1930" stroke="#5aa8ff">
+                <circle cx="48" cy="40" r="5" class="node-blink"/>
+                <circle cx="152" cy="40" r="5" class="node-blink"/>
+                <circle cx="40" cy="108" r="5" class="node-blink"/>
+                <circle cx="160" cy="108" r="5" class="node-blink"/>
+                <circle cx="100" cy="22" r="5" class="node-blink"/>
+              </g>
+              <circle cx="100" cy="75" r="22" stroke="rgba(0,212,255,.16)" class="pulse"/>
+            </svg>
+          </div>
+          <h3>Multi-Agent Collaboration</h3>
+          <p>Specialists confer, challenge, and divide work — a mesh of intelligence that behaves like a senior team.</p>
+        </article>
+
+        <!-- 04 Reasoning -->
+        <article class="cap-card" data-reveal data-spot>
+          <div class="cap-top"><span class="cap-idx">04</span><span class="cap-tag">Cognition</span></div>
+          <div class="cap-visual" aria-hidden="true">
+            <svg viewBox="0 0 200 150" fill="none">
+              <path d="M100 128V96M100 96 60 66M100 96l40-30M60 66 40 36M60 66l-4-36M140 66l-20-34M140 66l22-34" stroke="rgba(37,139,255,.4)" stroke-width="1"/>
+              <path d="M100 128V96M100 96 60 66M100 96l40-30M60 66 40 36M60 66l-4-36M140 66l-20-34M140 66l22-34" stroke="#00D4FF" stroke-width="1.2" class="draw" opacity=".7"/>
+              <circle cx="100" cy="128" r="4" fill="#258BFF"/>
+              <g fill="#0A1930" stroke="#7cc7ff">
+                <circle cx="40" cy="36" r="4.5"/><circle cx="56" cy="30" r="4.5"/><circle cx="120" cy="32" r="4.5"/><circle cx="162" cy="32" r="4.5"/>
+              </g>
+              <circle cx="100" cy="96" r="5" stroke="#F5F8FF" stroke-opacity=".7"/>
+            </svg>
+          </div>
+          <h3>Advanced Reasoning</h3>
+          <p>Structured deliberation over long horizons: hypothesis, evidence, constraint, decision.</p>
+        </article>
+
+        <!-- 05 Real-time -->
+        <article class="cap-card" data-reveal data-spot>
+          <div class="cap-top"><span class="cap-idx">05</span><span class="cap-tag">Live signal</span></div>
+          <div class="cap-visual" aria-hidden="true">
+            <svg viewBox="0 0 200 150" fill="none">
+              <path d="M14 112h172" stroke="rgba(148,169,200,.15)"/>
+              <path d="M14 75h172" stroke="rgba(148,169,200,.08)" stroke-dasharray="2 6"/>
+              <g fill="rgba(37,139,255,.5)" class="bar" style="transform-box:fill-box">
+                <rect x="34" y="86" width="9" height="26" rx="2"/>
+                <rect x="56" y="66" width="9" height="46" rx="2"/>
+                <rect x="78" y="42" width="9" height="70" rx="2" fill="rgba(0,212,255,.5)"/>
+                <rect x="100" y="72" width="9" height="40" rx="2"/>
+                <rect x="122" y="54" width="9" height="58" rx="2"/>
+                <rect x="144" y="88" width="9" height="24" rx="2"/>
+              </g>
+              <path d="M20 96 45 82 70 92 95 48 120 64 145 40 178 56" stroke="#9fe6ff" stroke-width="1.1" stroke-opacity=".8"/>
+              <circle cx="145" cy="40" r="3" fill="#00D4FF" class="pulse"/>
+              <path d="M14 132h34" stroke="rgba(0,212,255,.5)"/>
+            </svg>
+          </div>
+          <h3>Real-Time Decision Making</h3>
+          <p>Live signals, modelled consequences, and sub-second judgement at the edge of operations.</p>
+        </article>
+
+        <!-- 06 Orchestration -->
+        <article class="cap-card cap-card--full" data-reveal data-spot>
+          <div class="cap-top"><span class="cap-idx">06</span><span class="cap-tag">Orchestration</span></div>
+          <div class="cap-visual" aria-hidden="true">
+            <svg viewBox="0 0 320 170" fill="none">
+              <path d="M20 85h280" stroke="rgba(148,169,200,.16)"/>
+              <path d="M20 85h280" stroke="rgba(37,139,255,.5)" stroke-dasharray="3 9" class="flow"/>
+              <g fill="#0A1930" stroke="#5aa8ff">
+                <rect x="38" y="70" width="30" height="30" rx="7"/>
+                <rect x="108" y="70" width="30" height="30" rx="7"/>
+                <rect x="178" y="70" width="30" height="30" rx="7"/>
+                <rect x="248" y="70" width="30" height="30" rx="7"/>
+              </g>
+              <g fill="#8fd8ff" font-family="'JetBrains Mono',monospace" font-size="6.5" letter-spacing="1.6" text-anchor="middle">
+                <text x="53" y="118">INTAKE</text>
+                <text x="123" y="118">PLAN</text>
+                <text x="193" y="118">EXECUTE</text>
+                <text x="263" y="118">VERIFY</text>
+              </g>
+              <path d="M53 85h15M123 85h15M193 85h15" stroke="rgba(0,212,255,.55)"/>
+              <circle r="3.2" fill="#00D4FF">
+                <animateMotion dur="5s" repeatCount="indefinite" path="M20 85h280"/>
+              </circle>
+              <circle cx="53" cy="85" r="2" fill="#F5F8FF"/>
+              <circle cx="123" cy="85" r="2" fill="#F5F8FF"/>
+              <circle cx="193" cy="85" r="2" fill="#F5F8FF"/>
+              <circle cx="263" cy="85" r="2" fill="#F5F8FF"/>
+              <path d="M38 142h246" stroke="rgba(148,169,200,.1)" stroke-dasharray="1 5"/>
+            </svg>
+          </div>
+          <h3>Workflow Orchestration</h3>
+          <p>Durable, observable workflows that span systems, approvals, and humans in the loop — with retries, checkpoints, and full trace visibility.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= HOW IT WORKS ======================= -->
+  <section class="section how" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">04 — The Method</p>
+          <h2 class="h2" data-split>From Intention to <span class="serif grad">Outcome.</span></h2>
+        </div>
+        <div class="section-head__aside">
+          <p class="lead" data-reveal>A transparent loop. Every step is observable, interruptible, and grounded in the work you actually asked for.</p>
+        </div>
+      </div>
+
+      <div class="timeline" id="timeline">
+        <div class="tl-track" aria-hidden="true"><span class="tl-progress" id="tlProgress"></span></div>
+        <ol class="tl-steps">
+          <li class="tl-step" data-step>
+            <span class="tl-node" aria-hidden="true"></span>
+            <span class="tl-num">01</span>
+            <h3>Understand</h3>
+            <p>Receive a goal or instruction.</p>
+            <span class="tl-step__meta">Signal / intent</span>
+          </li>
+          <li class="tl-step" data-step>
+            <span class="tl-node" aria-hidden="true"></span>
+            <span class="tl-num">02</span>
+            <h3>Plan</h3>
+            <p>Analyze the objective and create an execution strategy.</p>
+            <span class="tl-step__meta">Deliberation / plan</span>
+          </li>
+          <li class="tl-step" data-step>
+            <span class="tl-node" aria-hidden="true"></span>
+            <span class="tl-num">03</span>
+            <h3>Execute</h3>
+            <p>Deploy specialized AI agents to perform tasks.</p>
+            <span class="tl-step__meta">Agents / tools</span>
+          </li>
+          <li class="tl-step" data-step>
+            <span class="tl-node" aria-hidden="true"></span>
+            <span class="tl-num">04</span>
+            <h3>Deliver</h3>
+            <p>Return completed work and actionable results.</p>
+            <span class="tl-step__meta">Outcome / proof</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TECHNOLOGY ======================= -->
+  <section class="section tech" id="technology">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">05 — Architecture</p>
+          <h2 class="h2" data-split>Engineered for Autonomous <span class="serif grad">Intelligence.</span></h2>
+        </div>
+        <div class="section-head__aside">
+          <p class="lead" data-reveal>Reasoning, memory, tools, and execution bound by policy. Select a layer to see how the system holds together under real work.</p>
+        </div>
+      </div>
+
+      <div class="tech-grid">
+        <div>
+          <div class="tech-list" id="techList">
+            <button class="tech-item is-active" type="button" data-layer="agents">
+              <span class="tech-item__idx">01</span>
+              <span class="tech-item__body">
+                <h3>Multi-Agent Architecture</h3>
+                <p>Specialist agents composed at runtime, each scoped to a role, tool set, and permission boundary.</p>
+              </span>
+            </button>
+            <button class="tech-item" type="button" data-layer="reasoning">
+              <span class="tech-item__idx">02</span>
+              <span class="tech-item__body">
+                <h3>Intelligent Reasoning</h3>
+                <p>A deliberation layer that plans, critiques its own work, and escalates uncertainty instead of guessing.</p>
+              </span>
+            </button>
+            <button class="tech-item" type="button" data-layer="tools">
+              <span class="tech-item__idx">03</span>
+              <span class="tech-item__body">
+                <h3>Tool Integrations</h3>
+                <p>Typed connectors to the systems your work already lives in — APIs, data warehouses, documents, and internal apps.</p>
+              </span>
+            </button>
+            <button class="tech-item" type="button" data-layer="memory">
+              <span class="tech-item__idx">04</span>
+              <span class="tech-item__body">
+                <h3>Memory Systems</h3>
+                <p>Episodic and semantic memory with provenance, retention rules, and retrieval you can audit line by line.</p>
+              </span>
+            </button>
+            <button class="tech-item" type="button" data-layer="orchestration">
+              <span class="tech-item__idx">05</span>
+              <span class="tech-item__body">
+                <h3>Real-Time Orchestration</h3>
+                <p>Event-driven coordination across long-running work, with checkpoints and complete trace visibility.</p>
+              </span>
+            </button>
+            <button class="tech-item" type="button" data-layer="secure">
+              <span class="tech-item__idx">06</span>
+              <span class="tech-item__body">
+                <h3>Secure Execution</h3>
+                <p>Sandboxed runtimes, least-privilege credentials, and policy checks at every consequential step.</p>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="tech-visual" id="techVisual" data-reveal>
+          <div class="tech-core-glow" aria-hidden="true"></div>
+          <svg class="tech-svg" viewBox="0 0 600 600" aria-hidden="true">
+            <defs>
+              <radialGradient id="coreFill" cx="46%" cy="38%" r="66%">
+                <stop offset="0%" stop-color="#f2fcff" stop-opacity="1"/>
+                <stop offset="22%" stop-color="#9fe6ff" stop-opacity=".95"/>
+                <stop offset="52%" stop-color="#258BFF" stop-opacity=".9"/>
+                <stop offset="82%" stop-color="#0d3f9e" stop-opacity=".55"/>
+                <stop offset="100%" stop-color="#041228" stop-opacity=".4"/>
+              </radialGradient>
+              <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#3fb6ff" stop-opacity=".35"/>
+                <stop offset="55%" stop-color="#1769FF" stop-opacity=".12"/>
+                <stop offset="100%" stop-color="#1769FF" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <circle cx="300" cy="300" r="254" class="ring"/>
+            <circle cx="300" cy="300" r="224" class="ring-dash orbit"/>
+            <circle cx="300" cy="300" r="160" class="ring"/>
+            <g class="orbit-rev" opacity=".5">
+              <circle cx="300" cy="76" r="2" fill="#00D4FF"/>
+              <circle cx="524" cy="300" r="1.5" fill="#258BFF"/>
+              <circle cx="300" cy="524" r="1.5" fill="#00D4FF"/>
+              <circle cx="76" cy="300" r="2" fill="#258BFF"/>
+            </g>
+
+            <path id="lnTop" class="link" d="M300 300C300 235 300 175 300 112"/>
+            <path id="lnLeft" class="link" d="M300 300C245 300 195 284 112 284"/>
+            <path id="lnRight" class="link" d="M488 284C405 284 355 300 300 300"/>
+            <path id="lnBL" class="link" d="M300 300C278 352 240 432 170 488"/>
+            <path id="lnBR" class="link" d="M430 488C360 432 322 352 300 300"/>
+            <path class="link-dash" d="M300 300C300 235 300 175 300 112"/>
+            <path class="link-dash" d="M300 300C245 300 195 284 112 284"/>
+            <path class="link-dash" d="M488 284C405 284 355 300 300 300"/>
+            <path class="link-dash" d="M300 300C278 352 240 432 170 488"/>
+            <path class="link-dash" d="M430 488C360 432 322 352 300 300"/>
+
+            <g class="flow-dots">
+              <circle r="2.6" fill="#9be9ff"><animateMotion dur="4.4s" repeatCount="indefinite"><mpath href="#lnTop"/></animateMotion></circle>
+              <circle r="2.6" fill="#9be9ff"><animateMotion dur="5.8s" begin=".7s" repeatCount="indefinite"><mpath href="#lnLeft"/></animateMotion></circle>
+              <circle r="2.6" fill="#9be9ff"><animateMotion dur="5.2s" begin="1.4s" repeatCount="indefinite"><mpath href="#lnRight"/></animateMotion></circle>
+              <circle r="2.6" fill="#9be9ff"><animateMotion dur="6.4s" begin="2s" repeatCount="indefinite"><mpath href="#lnBL"/></animateMotion></circle>
+              <circle r="2.6" fill="#9be9ff"><animateMotion dur="6s" begin="2.8s" repeatCount="indefinite"><mpath href="#lnBR"/></animateMotion></circle>
+            </g>
+
+            <circle cx="300" cy="300" r="78" fill="url(#coreHalo)"/>
+            <circle cx="300" cy="300" r="58" fill="url(#coreFill)" stroke="rgba(170,230,255,.75)" stroke-width="1"/>
+            <circle cx="300" cy="300" r="74" stroke="rgba(80,190,255,.35)" stroke-dasharray="2 8" class="orbit"/>
+            <circle cx="300" cy="300" r="24" stroke="rgba(245,248,255,.3)"/>
+            <circle cx="300" cy="300" r="4" fill="#F5F8FF"/>
+
+            <g fill="none" stroke="rgba(37,139,255,.22)">
+              <circle cx="300" cy="112" r="19"/>
+              <circle cx="112" cy="284" r="19"/>
+              <circle cx="488" cy="284" r="19"/>
+              <circle cx="170" cy="488" r="19"/>
+              <circle cx="430" cy="488" r="19"/>
+            </g>
+
+          </svg>
+
+          <button class="tech-chip tech-chip--core is-active" type="button" data-layer="orchestration" style="left:50%;top:50%"><i></i>Orchestration Core</button>
+          <button class="tech-chip" type="button" data-layer="reasoning" style="left:50%;top:11%"><i></i>Reasoning</button>
+          <button class="tech-chip" type="button" data-layer="memory" style="left:7.5%;top:47%"><i></i>Memory</button>
+          <button class="tech-chip" type="button" data-layer="tools" style="left:92.5%;top:47%"><i></i>Tools</button>
+          <button class="tech-chip" type="button" data-layer="agents" style="left:24%;top:89%"><i></i>Agent mesh</button>
+          <button class="tech-chip" type="button" data-layer="secure" style="left:76%;top:89%"><i></i>Secure runtime</button>
+
+          <div class="tech-legend"><span><i></i>Live data flow</span><span><i></i>Policy boundary</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SOLUTIONS ======================= -->
+  <section class="section solutions" id="solutions">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">06 — Solutions</p>
+          <h2 class="h2" data-split>Intelligence, <span class="serif grad">Applied.</span></h2>
+        </div>
+        <div class="section-head__aside">
+          <p class="lead" data-reveal>Domain-specific agent systems, tuned to the evidence, constraints, and pace of your industry.</p>
+        </div>
+      </div>
+
+      <div class="sol-wrap" data-reveal>
+        <div class="sol-tabs" role="tablist" aria-label="Industry solutions">
+          <button class="sol-tab is-active" type="button" role="tab" id="solTab0" aria-selected="true" aria-controls="solPanel0" tabindex="0" data-solution="0">
+            <span><i>01</i>Financial Intelligence</span>
+            <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1"/></svg>
+          </button>
+          <button class="sol-tab" type="button" role="tab" id="solTab1" aria-selected="false" aria-controls="solPanel1" tabindex="-1" data-solution="1">
+            <span><i>02</i>Life Sciences</span>
+            <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1"/></svg>
+          </button>
+          <button class="sol-tab" type="button" role="tab" id="solTab2" aria-selected="false" aria-controls="solPanel2" tabindex="-1" data-solution="2">
+            <span><i>03</i>Industrial Operations</span>
+            <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1"/></svg>
+          </button>
+          <button class="sol-tab" type="button" role="tab" id="solTab3" aria-selected="false" aria-controls="solPanel3" tabindex="-1" data-solution="3">
+            <span><i>04</i>Creative Systems</span>
+            <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.1"/></svg>
+          </button>
+        </div>
+
+        <div class="sol-panels">
+          <div class="sol-panel is-active" id="solPanel0" role="tabpanel" aria-labelledby="solTab0" data-sol-panel>
+            <div class="sol-panel__body">
+              <div class="sol-panel__eyebrow"><i></i><span class="mono">Capital / Risk / Reporting</span></div>
+              <h3>Compress weeks of analysis into an afternoon.</h3>
+              <p>Research, risk, and reporting agents that read every filing, model every scenario, and leave a defensible paper trail for the investment committee.</p>
+              <ul class="sol-points">
+                <li>Deal memo drafting</li>
+                <li>Risk surveillance</li>
+                <li>Compliance review</li>
+                <li>Portfolio monitoring</li>
+              </ul>
+            </div>
+            <div class="sol-metric">
+              <div class="sol-metric__value">72%</div>
+              <div class="sol-metric__label">faster diligence cycle / median across pilot desks</div>
+              <div class="sol-metric__bar"><span></span></div>
+            </div>
+          </div>
+
+          <div class="sol-panel" id="solPanel1" role="tabpanel" aria-labelledby="solTab1" data-sol-panel hidden>
+            <div class="sol-panel__body">
+              <div class="sol-panel__eyebrow"><i></i><span class="mono">Research / Clinical / Regulatory</span></div>
+              <h3>Every claim traceable to its source.</h3>
+              <p>Literature synthesis and protocol design agents that map the evidence landscape, surface contradictions, and keep every statement linked to a primary source.</p>
+              <ul class="sol-points">
+                <li>Systematic review</li>
+                <li>Protocol drafting</li>
+                <li>Safety signal triage</li>
+                <li>Regulatory mapping</li>
+              </ul>
+            </div>
+            <div class="sol-metric">
+              <div class="sol-metric__value">14×</div>
+              <div class="sol-metric__label">more literature covered per research cycle</div>
+              <div class="sol-metric__bar"><span></span></div>
+            </div>
+          </div>
+
+          <div class="sol-panel" id="solPanel2" role="tabpanel" aria-labelledby="solTab2" data-sol-panel hidden>
+            <div class="sol-panel__body">
+              <div class="sol-panel__eyebrow"><i></i><span class="mono">Telemetry / Maintenance / Supply</span></div>
+              <h3>See the failure before the line stops.</h3>
+              <p>Agents watch telemetry across the plant, diagnose anomalies against maintenance history, and dispatch the right work order with the right part already reserved.</p>
+              <ul class="sol-points">
+                <li>Anomaly diagnosis</li>
+                <li>Maintenance dispatch</li>
+                <li>Supply rebalancing</li>
+                <li>Shift reporting</li>
+              </ul>
+            </div>
+            <div class="sol-metric">
+              <div class="sol-metric__value">38%</div>
+              <div class="sol-metric__label">less unplanned downtime in first production year</div>
+              <div class="sol-metric__bar"><span></span></div>
+            </div>
+          </div>
+
+          <div class="sol-panel" id="solPanel3" role="tabpanel" aria-labelledby="solTab3" data-sol-panel hidden>
+            <div class="sol-panel__body">
+              <div class="sol-panel__eyebrow"><i></i><span class="mono">Brand / Campaign / Localisation</span></div>
+              <h3>Campaign systems that respect the brand.</h3>
+              <p>Creative agents research the audience, draft in your voice, and localise across markets — with brand rules enforced at generation, not after review.</p>
+              <ul class="sol-points">
+                <li>Audience research</li>
+                <li>Concept generation</li>
+                <li>Multi-market localisation</li>
+                <li>Asset compliance</li>
+              </ul>
+            </div>
+            <div class="sol-metric">
+              <div class="sol-metric__value">6×</div>
+              <div class="sol-metric__label">faster campaign production, same review bar</div>
+              <div class="sol-metric__bar"><span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT ======================= -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <p class="kicker">07 — About</p>
+          <div class="about-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 2.8 35 11.4v17.2L20 37.2 5 28.6V11.4Z" stroke="currentColor" stroke-opacity=".5"/>
+              <path d="M20 8.4 30.2 14.3v11.4L20 31.6l-10.2-5.9V14.3Z" stroke="currentColor" stroke-opacity=".8"/>
+              <circle cx="20" cy="20" r="2.4" fill="currentColor"/>
+            </svg>
+          </div>
+          <div>
+            <p class="about-statement" data-split>We build systems that don't just respond — they take <em>responsibility</em> for the outcome.</p>
+            <p class="about-body" data-reveal>NOETIC is an applied intelligence lab working at the boundary between reasoning and execution. Our team brings together researchers in planning and verification, systems engineers who have run infrastructure at scale, and operators who know what it costs when automation fails. We ship agents that are measured by the work they finish — not the answers they produce.</p>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <p class="body-copy" data-reveal style="max-width:52ch">Founded in San Francisco and built with teams across finance, life sciences, and industry, NOETIC operates as a single system: one reasoning core, a governed mesh of specialists, and an interface designed for people who need to trust the result.</p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <div class="about-stat__value"><span data-count="2021">2021</span></div>
+              <p class="about-stat__label">Founded in<br>San Francisco</p>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat__value"><span data-count="42">42</span></div>
+              <p class="about-stat__label">Researchers<br>&amp; engineers</p>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat__value"><span data-count="9">9</span></div>
+              <p class="about-stat__label">Industries in<br>production</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FINAL CTA ======================= -->
+  <section class="cta" id="start">
+    <canvas class="cta-canvas" id="ctaScene" aria-hidden="true"></canvas>
+    <div class="cta-scrim" aria-hidden="true"></div>
+    <div class="container cta-inner">
+      <p class="kicker">08 — Begin</p>
+      <h2 class="cta-title" data-split>The Future Doesn't Wait.<br><span class="serif grad">Neither Should You.</span></h2>
+      <p class="cta-sub" data-reveal>Step into a new era where intelligence becomes action.</p>
+      <a class="btn btn--primary btn--lg magnetic" href="#platform" data-reveal>
+        Start Exploring
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <p class="cta-note" data-reveal>No credit card / guided onboarding / private by default</p>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer__main">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="NOETIC — home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 2.8 35 11.4v17.2L20 37.2 5 28.6V11.4Z" stroke="currentColor" stroke-opacity=".42" stroke-width="1.1"/>
+              <path d="M20 8.4 30.2 14.3v11.4L20 31.6l-10.2-5.9V14.3Z" stroke="currentColor" stroke-opacity=".85" stroke-width=".9"/>
+              <ellipse cx="20" cy="20" rx="12.2" ry="4.6" transform="rotate(-28 20 20)" stroke="currentColor" stroke-opacity=".6" stroke-width=".9"/>
+              <circle cx="20" cy="20" r="2.5" fill="currentColor"/>
+              <circle cx="29.8" cy="13.1" r="1.5" fill="#00D4FF"/>
+            </svg>
+          </span>
+          <span class="brand__name">NOETIC<span class="brand__sub">Intelligence Systems</span></span>
+        </a>
+        <p class="footer__desc">An applied intelligence lab building autonomous agents that understand, reason, and finish the work that matters.</p>
+        <span class="footer__status"><i></i>All systems operational</span>
+      </div>
+
+      <div class="footer__col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a class="footer-link" href="#platform">Agent Platform</a></li>
+          <li><a class="footer-link" href="#ecosystem">Agent Ecosystem</a></li>
+          <li><a class="footer-link" href="#capabilities">Capabilities</a></li>
+          <li><a class="footer-link" href="#how-it-works">How It Works</a></li>
+          <li><a class="footer-link" href="#technology">Architecture</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a class="footer-link" href="#how-it-works">Method</a></li>
+          <li><a class="footer-link" href="#technology">Technology</a></li>
+          <li><a class="footer-link" href="#solutions">Solutions</a></li>
+          <li><button class="footer-link" type="button" data-open-access="request">Request Access</button></li>
+          <li><a class="footer-link" href="mailto:hello@noetic.ai?subject=NOETIC%20briefing%20request">Briefing Request</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a class="footer-link" href="#about">About</a></li>
+          <li><a class="footer-link" href="mailto:hello@noetic.ai">Contact</a></li>
+          <li><a class="footer-link" href="mailto:careers@noetic.ai?subject=Careers%20at%20NOETIC">Careers</a></li>
+          <li><a class="footer-link" href="#start">Early Access</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2026 NOETIC Intelligence, Inc. — San Francisco / London</p>
+      <div class="footer__legal">
+        <a href="#footer">Privacy</a>
+        <a href="#footer">Terms</a>
+        <a href="#footer">Security</a>
+      </div>
+      <div class="footer__socials">
+        <a class="social" href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="NOETIC on X">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.3 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L7.1 3.8H5.3L17.8 20Z"/></svg>
+        </a>
+        <a class="social" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="NOETIC on LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6.5 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.7c0-1.36-.03-3.11-1.95-3.11-1.95 0-2.25 1.48-2.25 3.01V21h-4V9Z"/></svg>
+        </a>
+        <a class="social" href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="NOETIC on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__wordmark" aria-hidden="true"><span>NOETIC</span></div>
+</footer>
+
+<!-- ======================= ACCESS MODAL ======================= -->
+<div class="modal" id="accessModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalCopy" aria-hidden="true">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__card">
+    <button class="modal__close" type="button" data-close-modal aria-label="Close dialog">
+      <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </button>
+
+    <div id="modalFormState">
+      <p class="modal__kicker" id="modalKicker">Early access</p>
+      <h2 id="modalTitle">Request your workspace.</h2>
+      <p class="modal__copy" id="modalCopy">NOETIC is onboarding a limited number of teams. Tell us where to reach you and we will open a private evaluation workspace.</p>
+      <form id="accessForm" novalidate>
+        <div class="field">
+          <label for="accessName">Full name</label>
+          <input id="accessName" name="name" type="text" autocomplete="name" placeholder="Alex Morgan" required>
+        </div>
+        <div class="field">
+          <label for="accessEmail">Work email</label>
+          <input id="accessEmail" name="email" type="email" autocomplete="email" placeholder="alex@company.com" required>
+        </div>
+        <div class="field">
+          <label for="accessCompany">Company <span style="opacity:.5">(optional)</span></label>
+          <input id="accessCompany" name="company" type="text" autocomplete="organization" placeholder="Company name">
+        </div>
+        <button class="btn btn--primary" type="submit" id="accessSubmit">Request access</button>
+        <p class="modal__note">This opens your email client with a prepared message. Nothing is stored by this page.</p>
+      </form>
+    </div>
+
+    <div class="modal__success" id="modalSuccess" aria-live="polite">
+      <div class="modal__success-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Your request is ready to send.</h3>
+      <p id="modalSuccessCopy">If your email client did not open, write to <a href="mailto:hello@noetic.ai">hello@noetic.ai</a> and we will take it from there.</p>
+      <button class="btn btn--ghost btn--sm" type="button" data-close-modal>Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- ======================= LIBRARIES ======================= -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+<script type="module">
+/* ============================================================
+   NOETIC — interaction, motion & WebGL
+   Three.js 0.160 · GSAP 3.12 · Lenis 1.1
+   ============================================================ */
+
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { ImprovedNoise } from 'three/addons/math/ImprovedNoise.js';
+
+const $ = (sel, ctx = document) => ctx.querySelector(sel);
+const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+
+const gsap = window.gsap || null;
+const ScrollTrigger = window.ScrollTrigger || null;
+const HAS_MOTION = !!(gsap && ScrollTrigger);
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+/* Touch devices get tap wording rather than hover wording. */
+const ecoHintEl = document.querySelector('.eco-hint');
+const hoverMq = window.matchMedia('(hover: hover) and (pointer: fine)');
+function setEcoHint() {
+  if (!ecoHintEl) return;
+  ecoHintEl.textContent = hoverMq.matches
+    ? 'Hover or select a node to inspect the agent'
+    : 'Tap a node to inspect';
+}
+setEcoHint();
+if (hoverMq.addEventListener) hoverMq.addEventListener('change', setEcoHint);
+const PAGE = { hidden: false };
+let lenis = null;
+
+if (HAS_MOTION) gsap.registerPlugin(ScrollTrigger);
+
+function supportsWebGL() {
+  try {
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  } catch (e) {
+    return false;
+  }
+}
+const WEBGL = supportsWebGL();
+if (!WEBGL) document.body.classList.add('no-webgl');
+document.addEventListener('visibilitychange', () => { PAGE.hidden = document.hidden; });
+
+/* ------------------------------------------------------------
+   Smooth scrolling
+   ------------------------------------------------------------ */
+
+function initScroll() {
+  if (!HAS_MOTION || reducedMotion || typeof window.Lenis === 'undefined') return;
+
+  lenis = new window.Lenis({
+    lerp: 0.085,
+    smoothWheel: true,
+    wheelMultiplier: 0.95,
+    touchMultiplier: 1.2,
+    syncTouch: false
+  });
+
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add((time) => lenis.raf(time * 1000));
+  gsap.ticker.lagSmoothing(0);
+}
+
+function scrollToTarget(target) {
+  if (!target) return;
+  if (lenis) {
+    lenis.scrollTo(target, { offset: -76, duration: 1.35 });
+  } else {
+    const y = target.getBoundingClientRect().top + window.pageYOffset - 76;
+    window.scrollTo({ top: y, behavior: reducedMotion ? 'auto' : 'smooth' });
+  }
+}
+
+/* ------------------------------------------------------------
+   Navigation
+   ------------------------------------------------------------ */
+
+const nav = $('#nav');
+const burger = $('#navBurger');
+const mobileMenu = $('#mobileMenu');
+let menuOpen = false;
+
+function setMenu(open) {
+  menuOpen = open;
+  if (!burger || !mobileMenu) return;
+  burger.classList.toggle('is-open', open);
+  burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  mobileMenu.classList.toggle('is-open', open);
+  mobileMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
+  nav.classList.toggle('is-open', open);
+  if (lenis) { open ? lenis.stop() : lenis.start(); }
+  document.documentElement.style.overflow = open ? 'hidden' : '';
+}
+
+if (burger) burger.addEventListener('click', () => setMenu(!menuOpen));
+
+function updateNavScroll() {
+  if (!nav) return;
+  const y = window.pageYOffset || document.documentElement.scrollTop;
+  nav.classList.toggle('is-scrolled', y > 24);
+}
+window.addEventListener('scroll', updateNavScroll, { passive: true });
+updateNavScroll();
+
+/* ------------------------------------------------------------
+   Anchors — every in-page link scrolls to a real section
+   ------------------------------------------------------------ */
+
+$$('a[href^="#"]').forEach((a) => {
+  a.addEventListener('click', (e) => {
+    const href = a.getAttribute('href');
+    if (!href || href.length < 2) return;
+    const target = document.getElementById(href.slice(1));
+    if (!target) return;
+    e.preventDefault();
+    if (menuOpen) setMenu(false);
+    closeModal();
+    scrollToTarget(target);
+    if (history.pushState) history.pushState(null, '', href);
+  });
+});
+
+/* ------------------------------------------------------------
+   Access dialog
+   ------------------------------------------------------------ */
+
+const modal = $('#accessModal');
+const modalFormState = $('#modalFormState');
+const modalSuccess = $('#modalSuccess');
+const modalTitle = $('#modalTitle');
+const modalCopy = $('#modalCopy');
+const modalKicker = $('#modalKicker');
+const modalSuccessCopy = $('#modalSuccessCopy');
+const accessForm = $('#accessForm');
+const accessName = $('#accessName');
+const accessEmail = $('#accessEmail');
+const accessCompany = $('#accessCompany');
+const accessSubmit = $('#accessSubmit');
+let modalMode = 'request';
+let lastFocused = null;
+
+const MODAL_COPY = {
+  request: {
+    kicker: 'Early access',
+    title: 'Request your workspace.',
+    copy: 'NOETIC is onboarding a limited number of teams. Tell us where to reach you and we will open a private evaluation workspace.',
+    submit: 'Request access',
+    subject: 'NOETIC — early access request'
+  },
+  signin: {
+    kicker: 'Workspace access',
+    title: 'Sign in to NOETIC.',
+    copy: 'Workspace access is invitation-only. Enter the email tied to your organisation and we will send a secure sign-in link.',
+    submit: 'Request sign-in link',
+    subject: 'NOETIC — workspace sign-in request'
+  }
+};
+
+function openModal(mode = 'request') {
+  if (!modal) return;
+  modalMode = mode;
+  const copy = MODAL_COPY[mode] || MODAL_COPY.request;
+  modalKicker.textContent = copy.kicker;
+  modalTitle.textContent = copy.title;
+  modalCopy.textContent = copy.copy;
+  accessSubmit.textContent = copy.submit;
+
+  modalFormState.style.display = '';
+  modalSuccess.classList.remove('is-visible');
+  accessForm.reset();
+  accessEmail.removeAttribute('aria-invalid');
+
+  lastFocused = document.activeElement;
+  modal.classList.add('is-open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.documentElement.style.overflow = 'hidden';
+  if (lenis) lenis.stop();
+  window.setTimeout(() => { if (accessName) accessName.focus({ preventScroll: true }); }, 520);
+}
+
+function closeModal() {
+  if (!modal || !modal.classList.contains('is-open')) return;
+  modal.classList.remove('is-open');
+  modal.setAttribute('aria-hidden', 'true');
+  document.documentElement.style.overflow = menuOpen ? 'hidden' : '';
+  if (lenis && !menuOpen) lenis.start();
+  if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+}
+
+$$('[data-open-access]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    if (menuOpen) setMenu(false);
+    openModal(btn.getAttribute('data-open-access') || 'request');
+  });
+});
+
+if (modal) {
+  $$('[data-close-modal]', modal).forEach((el) => el.addEventListener('click', closeModal));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (modal.classList.contains('is-open')) closeModal();
+      else if (menuOpen) setMenu(false);
+    }
+    if (e.key === 'Tab' && modal.classList.contains('is-open')) {
+      const focusables = $$('button, input, a[href]', modal).filter(
+        (el) => !el.disabled && el.offsetParent !== null
+      );
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  if (accessForm) {
+    accessForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = accessName.value.trim();
+      const email = accessEmail.value.trim();
+      const company = accessCompany.value.trim();
+      const valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+
+      if (!valid) {
+        accessEmail.setAttribute('aria-invalid', 'true');
+        accessEmail.focus();
+        return;
+      }
+      accessEmail.removeAttribute('aria-invalid');
+      const copy = MODAL_COPY[modalMode] || MODAL_COPY.request;
+      const body = [
+        `Name: ${name || '—'}`,
+        `Email: ${email}`,
+        `Company: ${company || '—'}`,
+        '',
+        `Requested via the NOETIC site — ${modalMode === 'signin' ? 'workspace sign-in' : 'early access'}.`
+      ].join('\n');
+      const href = `mailto:hello@noetic.ai?subject=${encodeURIComponent(copy.subject)}&body=${encodeURIComponent(body)}`;
+      modalFormState.style.display = 'none';
+      modalSuccess.classList.add('is-visible');
+      if (modalSuccessCopy) {
+        modalSuccessCopy.innerHTML = `Your message to <a href="${href}">hello@noetic.ai</a> is prepared. If your email client did not open, use the link to send it directly.`;
+      }
+      window.location.href = href;
+    });
+  }
+}
+
+/* ------------------------------------------------------------
+   Mobile menu anchor links
+   ------------------------------------------------------------ */
+
+$$('.mm-link').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+
+/* ------------------------------------------------------------
+   Cursor, magnetic buttons, spotlight, tilt
+   ------------------------------------------------------------ */
+
+function initPointerFX() {
+  if (!finePointer || reducedMotion || !gsap) return;
+
+  document.body.classList.add('cursor-active');
+  const dot = document.createElement('div');
+  const ring = document.createElement('div');
+  dot.className = 'cursor-dot';
+  ring.className = 'cursor-ring';
+  dot.setAttribute('aria-hidden', 'true');
+  ring.setAttribute('aria-hidden', 'true');
+  document.body.append(dot, ring);
+
+  const ringX = gsap.quickTo(ring, 'x', { duration: 0.45, ease: 'power3' });
+  const ringY = gsap.quickTo(ring, 'y', { duration: 0.45, ease: 'power3' });
+  let hasMoved = false;
+
+  window.addEventListener('pointermove', (e) => {
+    if (e.pointerType === 'touch') return;
+    if (!hasMoved) { hasMoved = true; document.body.classList.add('cursor-ready'); }
+    gsap.set(dot, { x: e.clientX, y: e.clientY });
+    ringX(e.clientX);
+    ringY(e.clientY);
+  }, { passive: true });
+
+  document.addEventListener('pointerover', (e) => {
+    if (e.target.closest && e.target.closest('a, button, [role="tab"], .cap-card, .feature-card, .agent-btn, .tech-item, .tech-chip, .sol-tab')) {
+      document.body.classList.add('cursor-hover');
+    }
+  });
+  document.addEventListener('pointerout', (e) => {
+    if (e.target.closest && e.target.closest('a, button, [role="tab"], .cap-card, .feature-card, .agent-btn, .tech-item, .tech-chip, .sol-tab')) {
+      if (!e.relatedTarget || !e.relatedTarget.closest || !e.relatedTarget.closest('a, button, [role="tab"], .cap-card, .feature-card, .agent-btn, .tech-item, .tech-chip, .sol-tab')) {
+        document.body.classList.remove('cursor-hover');
+      }
+    }
+  });
+
+  $$('.magnetic').forEach((el) => {
+    el.addEventListener('pointermove', (e) => {
+      if (e.pointerType === 'touch') return;
+      const r = el.getBoundingClientRect();
+      const x = ((e.clientX - r.left) / r.width - 0.5) * 12;
+      const y = ((e.clientY - r.top) / r.height - 0.5) * 10;
+      gsap.to(el, { x, y, duration: 0.5, ease: 'power3.out', overwrite: 'auto' });
+    });
+    el.addEventListener('pointerleave', () => {
+      gsap.to(el, { x: 0, y: 0, duration: 0.8, ease: 'elastic.out(1, 0.45)', overwrite: 'auto' });
+    });
+  });
+
+  $$('[data-spot]').forEach((el) => {
+    el.addEventListener('pointermove', (e) => {
+      if (e.pointerType === 'touch') return;
+      const r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', `${((e.clientX - r.left) / r.width) * 100}%`);
+      el.style.setProperty('--my', `${((e.clientY - r.top) / r.height) * 100}%`);
+    });
+  });
+
+  $$('.tilt').forEach((card) => {
+    card.addEventListener('pointermove', (e) => {
+      if (e.pointerType === 'touch') return;
+      const r = card.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - 0.5;
+      const py = (e.clientY - r.top) / r.height - 0.5;
+      gsap.to(card, {
+        rotateY: px * 7,
+        rotateX: -py * 7,
+        transformPerspective: 900,
+        duration: 0.6,
+        ease: 'power2.out',
+        overwrite: 'auto'
+      });
+    });
+    card.addEventListener('pointerleave', () => {
+      gsap.to(card, { rotateY: 0, rotateX: 0, duration: 1, ease: 'elastic.out(1, 0.55)', overwrite: 'auto' });
+    });
+  });
+}
+
+/* ------------------------------------------------------------
+   Text splitting & reveals
+   ------------------------------------------------------------ */
+
+function splitWords(el) {
+  if (!el || el.dataset.splitDone === '1') return el ? $$('.word__i', el) : [];
+  const out = [];
+  const walk = (node) => {
+    Array.from(node.childNodes).forEach((child) => {
+      if (child.nodeType === 3) {
+        const text = child.textContent;
+        if (!text || !text.trim()) return;
+        const frag = document.createDocumentFragment();
+        text.split(/(\s+)/).forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+          const word = document.createElement('span');
+          word.className = 'word';
+          const inner = document.createElement('span');
+          inner.className = 'word__i';
+          inner.textContent = part;
+          word.appendChild(inner);
+          frag.appendChild(word);
+          out.push(inner);
+        });
+        child.replaceWith(frag);
+      } else if (child.nodeType === 1 && child.tagName !== 'BR' && child.tagName !== 'SVG') {
+        if (child.classList && (child.classList.contains('grad') || child.classList.contains('serif'))) {
+          const word = document.createElement('span');
+          word.className = 'word word--atomic';
+          const inner = document.createElement('span');
+          inner.className = 'word__i';
+          child.parentNode.replaceChild(word, child);
+          inner.appendChild(child);
+          word.appendChild(inner);
+          out.push(inner);
+        } else {
+          walk(child);
+        }
+      }
+    });
+  };
+  walk(el);
+  el.dataset.splitDone = '1';
+  return out;
+}
+
+let heroWords = [];
+
+function initReveals() {
+  if (!HAS_MOTION) return;
+
+  const heroTitle = $('.hero-title');
+  if (heroTitle) heroWords = splitWords(heroTitle);
+  if (!reducedMotion) {
+    gsap.set(heroWords, { yPercent: 118 });
+    gsap.set('[data-hero]', { opacity: 0 });
+  }
+
+  $$('[data-split]').forEach((el) => {
+    if (el.closest('.hero') || el.classList.contains('hero-title')) return;
+    const words = splitWords(el);
+    if (reducedMotion || !words.length) return;
+    gsap.from(words, {
+      yPercent: 118,
+      duration: 1.05,
+      ease: 'power4.out',
+      stagger: 0.035,
+      scrollTrigger: { trigger: el, start: 'top 87%', once: true }
+    });
+  });
+
+  if (reducedMotion) return;
+
+  $$('[data-reveal]').forEach((el) => {
+    gsap.from(el, {
+      opacity: 0,
+      y: 24,
+      duration: 0.95,
+      ease: 'power3.out',
+      scrollTrigger: { trigger: el, start: 'top 90%', once: true }
+    });
+  });
+
+  $$('[data-step]').forEach((step) => {
+    ScrollTrigger.create({
+      trigger: step,
+      start: 'top 76%',
+      onEnter: () => step.classList.add('is-live'),
+      onLeaveBack: () => step.classList.remove('is-live')
+    });
+  });
+
+  if (heroTitle) {
+    gsap.to('.hero-canvas', {
+      opacity: 0.18,
+      ease: 'none',
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
+    });
+    gsap.to('.hero-copy', {
+      y: -50,
+      opacity: 0.25,
+      ease: 'none',
+      scrollTrigger: { trigger: '.hero', start: '35% top', end: 'bottom top', scrub: true }
+    });
+  }
+}
+
+/* ------------------------------------------------------------
+   Hero entrance
+   ------------------------------------------------------------ */
+
+function heroEntrance() {
+  if (!HAS_MOTION) return;
+  if (reducedMotion) {
+    gsap.set('[data-hero]', { opacity: 1, y: 0 });
+    gsap.set(heroWords, { yPercent: 0 });
+    return;
+  }
+  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+  tl.from('.status-pill', { opacity: 0, y: 14, duration: 0.7 }, 0.05)
+    .to('.hero .eyebrow', { opacity: 1, duration: 0.7 }, 0.12)
+    .to('.hero-title', { opacity: 1, duration: 0.1 }, 0.16)
+    .to(heroWords, { yPercent: 0, duration: 1, ease: 'power4.out', stagger: 0.055 }, 0.2)
+    .to('.hero-sub', { opacity: 1, duration: 0.8 }, 0.56)
+    .to('.hero-cta', { opacity: 1, duration: 0.8 }, 0.68)
+    .to('.hero-foot', { opacity: 1, duration: 0.8 }, 0.8)
+    .to('.scroll-cue', { opacity: 1, duration: 0.8 }, 0.92);
+  gsap.set('.scroll-cue', { opacity: 0 });
+}
+
+/* ------------------------------------------------------------
+   Intro loader
+   ------------------------------------------------------------ */
+
+function initIntro() {
+  const intro = $('#intro');
+  if (!intro) { heroEntrance(); return; }
+
+  if (reducedMotion) {
+    intro.classList.add('is-done');
+    window.setTimeout(() => intro.remove(), 50);
+    heroEntrance();
+    return;
+  }
+
+  const finish = () => {
+    intro.classList.add('is-done');
+    document.documentElement.classList.remove('is-loading');
+    heroEntrance();
+    window.setTimeout(() => { if (intro.parentNode) intro.remove(); }, 1000);
+  };
+
+  window.setTimeout(finish, 900);
+}
+
+/* ------------------------------------------------------------
+   Nav active state
+   ------------------------------------------------------------ */
+
+function initNavActive() {
+  if (!HAS_MOTION) return;
+  const map = ['platform', 'capabilities', 'technology', 'solutions', 'about'];
+  map.forEach((id) => {
+    const section = document.getElementById(id);
+    if (!section) return;
+    ScrollTrigger.create({
+      trigger: section,
+      start: 'top 45%',
+      end: 'bottom 45%',
+      onToggle: (self) => {
+        if (!self.isActive) return;
+        $$('.nav-link').forEach((a) => a.classList.toggle('is-active', a.dataset.nav === id));
+      }
+    });
+  });
+}
+
+/* ------------------------------------------------------------
+   Timeline scroll progress
+   ------------------------------------------------------------ */
+
+function initTimeline() {
+  if (!HAS_MOTION) return;
+  const timeline = $('#timeline');
+  const progress = $('#tlProgress');
+  if (!timeline || !progress) return;
+
+  ScrollTrigger.create({
+    trigger: timeline,
+    start: 'top 74%',
+    end: 'bottom 52%',
+    scrub: 0.5,
+    onUpdate: (self) => {
+      const vertical = window.innerWidth <= 960;
+      progress.style.transform = vertical
+        ? `scaleY(${self.progress})`
+        : `scaleX(${self.progress})`;
+    }
+  });
+  if (reducedMotion) {
+    progress.style.transform = window.innerWidth <= 960 ? 'scaleY(1)' : 'scaleX(1)';
+  }
+}
+
+/* ------------------------------------------------------------
+   Technology layer interactions
+   ------------------------------------------------------------ */
+
+const LAYER_LABELS = ['agents', 'reasoning', 'tools', 'memory', 'secure', 'orchestration'];
+const LAYER_PATH = { reasoning: 'lnTop', memory: 'lnLeft', tools: 'lnRight', agents: 'lnBL', secure: 'lnBR' };
+
+function initTech() {
+  const items = $$('.tech-item');
+  const chips = $$('.tech-chip');
+  if (!items.length) return;
+
+  let locked = false;
+  let hovered = false;
+  let timer = null;
+  let index = 0;
+
+  const apply = (key) => {
+    items.forEach((b) => b.classList.toggle('is-active', b.dataset.layer === key));
+    chips.forEach((b) => b.classList.toggle('is-active', b.dataset.layer === key));
+    Object.keys(LAYER_PATH).forEach((k) => {
+      const path = document.getElementById(LAYER_PATH[k]);
+      if (!path) return;
+      path.classList.toggle('is-active', key === 'orchestration' || k === key);
+    });
+  };
+
+  const select = (key, user) => {
+    apply(key);
+    if (user) {
+      locked = true;
+      if (timer) { clearInterval(timer); timer = null; }
+    }
+  };
+
+  items.concat(chips).forEach((btn) => {
+    btn.addEventListener('click', () => select(btn.dataset.layer, true));
+  });
+
+  const section = document.getElementById('technology');
+  if (section) {
+    section.addEventListener('pointerenter', () => { hovered = true; });
+    section.addEventListener('pointerleave', () => { hovered = false; });
+  }
+
+  let inView = false;
+  if ('IntersectionObserver' in window && section) {
+    new IntersectionObserver((entries) => {
+      entries.forEach((entry) => { inView = entry.isIntersecting; });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.15 }).observe(section);
+  }
+
+  apply('agents');
+
+  if (!reducedMotion) {
+    timer = window.setInterval(() => {
+      if (locked || hovered || !inView || PAGE.hidden) return;
+      index = (index + 1) % LAYER_LABELS.length;
+      apply(LAYER_LABELS[index]);
+    }, 4200);
+  }
+}
+
+/* ------------------------------------------------------------
+   Solutions tabs
+   ------------------------------------------------------------ */
+
+function initSolutions() {
+  const tabs = $$('.sol-tab');
+  const panels = $$('[data-sol-panel]');
+  if (!tabs.length) return;
+
+  const select = (i, focus) => {
+    tabs.forEach((tab, j) => {
+      const on = i === j;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach((panel, j) => {
+      const on = i === j;
+      panel.classList.toggle('is-active', on);
+      if (on) panel.removeAttribute('hidden');
+      else panel.setAttribute('hidden', '');
+    });
+    if (focus) tabs[i].focus();
+  };
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(i));
+    tab.addEventListener('keydown', (e) => {
+      let next = null;
+      if (e.key === 'ArrowRight') next = (i + 1) % tabs.length;
+      if (e.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
+      if (e.key === 'Home') next = 0;
+      if (e.key === 'End') next = tabs.length - 1;
+      if (next === null) return;
+      e.preventDefault();
+      select(next, true);
+    });
+  });
+
+  select(0);
+}
+
+/* ------------------------------------------------------------
+   About counters
+   ------------------------------------------------------------ */
+
+function initCounters() {
+  if (!HAS_MOTION) return;
+  $$('[data-count]').forEach((el) => {
+    const target = parseInt(el.dataset.count, 10);
+    if (!Number.isFinite(target)) return;
+    if (reducedMotion) { el.textContent = String(target); return; }
+    ScrollTrigger.create({
+      trigger: el,
+      start: 'top 92%',
+      once: true,
+      onEnter: () => {
+        const obj = { v: target > 1000 ? target - 30 : 0 };
+        gsap.to(obj, {
+          v: target,
+          duration: target > 1000 ? 1.4 : 1.8,
+          ease: 'power2.out',
+          onUpdate: () => { el.textContent = String(Math.round(obj.v)); }
+        });
+      }
+    });
+  });
+}
+
+/* ============================================================
+   WebGL
+   ============================================================ */
+
+let glowTexture = null;
+function getGlowTexture() {
+  if (glowTexture) return glowTexture;
+  const size = 128;
+  const c = document.createElement('canvas');
+  c.width = c.height = size;
+  const ctx = c.getContext('2d');
+  const g = ctx.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
+  g.addColorStop(0, 'rgba(255,255,255,1)');
+  g.addColorStop(0.1, 'rgba(220,246,255,0.7)');
+  g.addColorStop(0.26, 'rgba(90,175,255,0.24)');
+  g.addColorStop(0.48, 'rgba(40,120,255,0.09)');
+  g.addColorStop(0.72, 'rgba(23,105,255,0.025)');
+  g.addColorStop(1, 'rgba(23,105,255,0)');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, size, size);
+  glowTexture = new THREE.CanvasTexture(c);
+  glowTexture.colorSpace = THREE.SRGBColorSpace;
+  return glowTexture;
+}
+
+const NOISE_GLSL = `
+vec3 mod289(vec3 x){ return x - floor(x * (1.0 / 289.0)) * 289.0; }
+vec4 mod289(vec4 x){ return x - floor(x * (1.0 / 289.0)) * 289.0; }
+vec4 permute(vec4 x){ return mod289(((x * 34.0) + 1.0) * x); }
+vec4 taylorInvSqrt(vec4 r){ return 1.79284291400159 - 0.85373472095314 * r; }
+float snoise(vec3 v){
+  const vec2 C = vec2(1.0 / 6.0, 1.0 / 3.0);
+  const vec4 D = vec4(0.0, 0.5, 1.0, 2.0);
+  vec3 i  = floor(v + dot(v, C.yyy));
+  vec3 x0 = v - i + dot(i, C.xxx);
+  vec3 g = step(x0.yzx, x0.xyz);
+  vec3 l = 1.0 - g;
+  vec3 i1 = min(g.xyz, l.zxy);
+  vec3 i2 = max(g.xyz, l.zxy);
+  vec3 x1 = x0 - i1 + C.xxx;
+  vec3 x2 = x0 - i2 + C.yyy;
+  vec3 x3 = x0 - D.yyy;
+  i = mod289(i);
+  vec4 p = permute(permute(permute(
+             i.z + vec4(0.0, i1.z, i2.z, 1.0))
+           + i.y + vec4(0.0, i1.y, i2.y, 1.0))
+           + i.x + vec4(0.0, i1.x, i2.x, 1.0));
+  float n_ = 0.142857142857;
+  vec3 ns = n_ * D.wyz - D.xzx;
+  vec4 j = p - 49.0 * floor(p * ns.z * ns.z);
+  vec4 x_ = floor(j * ns.z);
+  vec4 y_ = floor(j - 7.0 * x_);
+  vec4 x = x_ * ns.x + ns.yyyy;
+  vec4 y = y_ * ns.x + ns.yyyy;
+  vec4 h = 1.0 - abs(x) - abs(y);
+  vec4 b0 = vec4(x.xy, y.xy);
+  vec4 b1 = vec4(x.zw, y.zw);
+  vec4 s0 = floor(b0) * 2.0 + 1.0;
+  vec4 s1 = floor(b1) * 2.0 + 1.0;
+  vec4 sh = -step(h, vec4(0.0));
+  vec4 a0 = b0.xzyw + s0.xzyw * sh.xxyy;
+  vec4 a1 = b1.xzyw + s1.xzyw * sh.zzww;
+  vec3 p0 = vec3(a0.xy, h.x);
+  vec3 p1 = vec3(a0.zw, h.y);
+  vec3 p2 = vec3(a1.xy, h.z);
+  vec3 p3 = vec3(a1.zw, h.w);
+  vec4 norm = taylorInvSqrt(vec4(dot(p0, p0), dot(p1, p1), dot(p2, p2), dot(p3, p3)));
+  p0 *= norm.x; p1 *= norm.y; p2 *= norm.z; p3 *= norm.w;
+  vec4 m = max(0.6 - vec4(dot(x0, x0), dot(x1, x1), dot(x2, x2), dot(x3, x3)), 0.0);
+  m = m * m;
+  return 42.0 * dot(m * m, vec4(dot(p0, x0), dot(p1, x1), dot(p2, x2), dot(p3, x3)));
+}
+`;
+
+const CORE_VERT = `
+uniform float uTime;
+uniform float uAmp;
+varying vec3 vNormal;
+varying vec3 vView;
+varying float vNoise;
+${NOISE_GLSL}
+void main(){
+  vec3 n = normalize(position);
+  float n1 = snoise(n * 1.7 + vec3(0.0, uTime * 0.13, uTime * 0.09));
+  float n2 = snoise(n * 3.4 - vec3(uTime * 0.11, 0.0, uTime * 0.17));
+  float n3 = snoise(n * 6.8 + vec3(uTime * 0.22));
+  float disp = (n1 * 0.62 + n2 * 0.26 + n3 * 0.12) * uAmp;
+  vec3 p = position + normal * disp;
+  vec4 mv = modelViewMatrix * vec4(p, 1.0);
+  vNormal = normalize(normalMatrix * normal);
+  vView = normalize(-mv.xyz);
+  vNoise = n1 * 0.6 + n2 * 0.4;
+  gl_Position = projectionMatrix * mv;
+}
+`;
+
+const CORE_FRAG = `
+uniform vec3 uC1;
+uniform vec3 uC2;
+uniform vec3 uC3;
+uniform float uOpacity;
+varying vec3 vNormal;
+varying vec3 vView;
+varying float vNoise;
+void main(){
+  float fres = pow(1.0 - clamp(dot(normalize(vNormal), normalize(vView)), 0.0, 1.0), 2.2);
+  float light = clamp(dot(normalize(vNormal), normalize(vec3(-0.45, 0.55, 0.7))), 0.0, 1.0);
+  vec3 col = mix(uC1, uC2, smoothstep(-0.6, 0.5, vNoise));
+  col = mix(col, uC3, fres * 0.9);
+  col += uC3 * pow(light, 3.0) * 0.18;
+  col += uC3 * smoothstep(0.45, 1.0, vNoise) * 0.16;
+  col += uC3 * smoothstep(0.35, 0.95, -vNoise) * 0.08;
+  gl_FragColor = vec4(col * (0.62 + fres * 1.15), uOpacity);
+}
+`;
+
+const GLOW_VERT = `
+varying vec3 vNormal;
+varying vec3 vView;
+void main(){
+  vec4 mv = modelViewMatrix * vec4(position, 1.0);
+  vNormal = normalize(normalMatrix * normal);
+  vView = normalize(-mv.xyz);
+  gl_Position = projectionMatrix * mv;
+}
+`;
+
+const GLOW_FRAG = `
+uniform vec3 uColor;
+uniform float uPower;
+uniform float uOpacity;
+varying vec3 vNormal;
+varying vec3 vView;
+void main(){
+  float rim = pow(clamp(1.0 - dot(normalize(vNormal), normalize(vView)), 0.0, 1.0), uPower);
+  gl_FragColor = vec4(uColor, rim * uOpacity);
+}
+`;
+
+function makeCoreMaterial(amp, c1, c2, c3, opacity, opaque = false) {
+  return new THREE.ShaderMaterial({
+    uniforms: {
+      uTime: { value: 0 },
+      uAmp: { value: amp },
+      uC1: { value: new THREE.Color(c1) },
+      uC2: { value: new THREE.Color(c2) },
+      uC3: { value: new THREE.Color(c3) },
+      uOpacity: { value: opacity }
+    },
+    vertexShader: CORE_VERT,
+    fragmentShader: CORE_FRAG,
+    transparent: !opaque,
+    depthWrite: opaque,
+    blending: opaque ? THREE.NormalBlending : THREE.AdditiveBlending
+  });
+}
+
+/* ------------------------------------------------------------
+   HERO BRAIN — procedural point-cloud brain
+   ------------------------------------------------------------ */
+
+function createBrainField(mobile) {
+  const noise = new ImprovedNoise();
+  const rand = THREE.MathUtils.randFloat;
+  const gauss = (x) => Math.exp(-x * x);
+  const randomDir = () => new THREE.Vector3().randomDirection();
+  const pos = [];
+  const nrm = [];
+  const shade = [];
+  const addPoint = (p, n, s) => {
+    pos.push(p.x, p.y, p.z);
+    nrm.push(n.x, n.y, n.z);
+    shade.push(s);
+  };
+
+  // 1 inside a fold (sulcus), 0 on a ridge (gyrus)
+  const groove = (p) => {
+    const wx = noise.noise(p.x * 2.1, p.y * 2.1, p.z * 2.1);
+    const wy = noise.noise(p.y * 2.1 + 7, p.z * 2.1, p.x * 2.1);
+    const n = noise.noise(p.x * 3.6 + wx * 1.3, p.y * 3.6 + wy * 1.3, p.z * 3.6 + 3);
+    return gauss(n / 0.13);
+  };
+
+  const cortexPoint = (u, side) => {
+    const p = new THREE.Vector3(u.x * 0.56, u.y * 0.72, u.z * 1.15);
+    p.x *= 1 - 0.14 * Math.max(0, u.z); // narrower forehead
+    if (u.y < 0) {
+      p.y *= u.z < -0.2 ? 0.48 : 0.62; // flat underside
+      const lateral = THREE.MathUtils.smoothstep(u.x * side, -0.1, 0.7);
+      p.y -= 0.3 * lateral * gauss((u.z - 0.18) / 0.4) * Math.min(1, -u.y * 2); // temporal lobe
+    }
+    p.x += side * 0.45;
+    if (p.x * side < 0.035) p.x = side * (0.035 + Math.random() * 0.01); // central fissure
+    return p;
+  };
+
+  const perSide = mobile ? 9000 : 20000;
+  for (const side of [-1, 1]) {
+    for (let count = 0; count < perSide;) {
+      const u = randomDir();
+      const p = cortexPoint(u, side);
+      const g = groove(p);
+      if (Math.random() < g * 0.8) continue; // fewer points in folds
+      p.addScaledVector(u, -0.11 * g + rand(-0.006, 0.006));
+      const medial = p.x * side < 0.06 ? 0.3 : 1; // dim the inner walls
+      addPoint(p, u, (1 - 0.9 * g) * medial);
+      count += 1;
+    }
+    // cerebellum: fine horizontal stripes
+    const cere = mobile ? 1400 : 3000;
+    for (let i = 0; i < cere; i += 1) {
+      const u = randomDir();
+      const stripe = gauss(Math.sin(u.y * 24 + u.x * 3) / 0.3);
+      const p = new THREE.Vector3(u.x * 0.4, u.y * 0.25, u.z * 0.37).multiplyScalar(1 - 0.05 * stripe);
+      p.add(new THREE.Vector3(side * 0.3, -0.56, -0.66));
+      addPoint(p, u, 0.85 - 0.65 * stripe);
+    }
+  }
+
+  // brain stem
+  const stemPts = mobile ? 1100 : 2400;
+  for (let i = 0; i < stemPts; i += 1) {
+    const t = Math.random();
+    const a = Math.random() * Math.PI * 2;
+    const r = THREE.MathUtils.lerp(0.19, 0.09, t) + 0.04 * gauss((t - 0.25) / 0.15);
+    const n = new THREE.Vector3(Math.cos(a), 0, Math.sin(a));
+    addPoint(new THREE.Vector3(n.x * r, -0.35 - t * 0.95, -0.2 - t * 0.25 + n.z * r), n, 0.6);
+  }
+
+  // centre + scale so the brain fills roughly the same space the globe did
+  const count = pos.length / 3;
+  let minX = Infinity, minY = Infinity, minZ = Infinity, maxX = -Infinity, maxY = -Infinity, maxZ = -Infinity;
+  for (let i = 0; i < count; i += 1) {
+    const x = pos[i * 3], y = pos[i * 3 + 1], z = pos[i * 3 + 2];
+    if (x < minX) minX = x; if (x > maxX) maxX = x;
+    if (y < minY) minY = y; if (y > maxY) maxY = y;
+    if (z < minZ) minZ = z; if (z > maxZ) maxZ = z;
+  }
+  const cx = (minX + maxX) / 2;
+  const cy = (minY + maxY) / 2;
+  const cz = (minZ + maxZ) / 2;
+  const span = Math.max(maxY - minY, maxX - minX);
+  const s = 2.5 / Math.max(0.001, span);
+  for (let i = 0; i < count; i += 1) {
+    pos[i * 3] = (pos[i * 3] - cx) * s;
+    pos[i * 3 + 1] = (pos[i * 3 + 1] - cy) * s;
+    pos[i * 3 + 2] = (pos[i * 3 + 2] - cz) * s;
+  }
+
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  geometry.setAttribute('normal', new THREE.Float32BufferAttribute(nrm, 3));
+  geometry.setAttribute('shade', new THREE.Float32BufferAttribute(shade, 1));
+
+  // sparsely connected neural network inside the brain
+  const nodes = [];
+  const wantNodes = mobile ? 260 : 460;
+  let guard = 0;
+  while (nodes.length < wantNodes && guard < wantNodes * 40) {
+    guard += 1;
+    const i = Math.floor(Math.random() * count) * 3;
+    const p = new THREE.Vector3(pos[i], pos[i + 1], pos[i + 2]);
+    if (Math.abs(p.y) < 1.05 && p.z > -0.9) nodes.push(p.multiplyScalar(rand(0.8, 0.97)));
+  }
+  const edges = [];
+  nodes.forEach((a) => {
+    nodes
+      .map((b, j) => [a.distanceToSquared(b), j])
+      .sort((x, y) => x[0] - y[0])
+      .slice(1, 4)
+      .forEach(([, j]) => edges.push([a, nodes[j]]));
+  });
+
+  return { geometry, nodes, edges };
+}
+
+/* ------------------------------------------------------------
+   HERO SCENE
+   ------------------------------------------------------------ */
+
+class HeroScene {
+  constructor(canvas) {
+    this.canvas = canvas;
+    this.wrap = canvas.parentElement;
+    this.visible = true;
+    this.scroll = 0;
+    this.tx = 0;
+    this.ty = 0;
+    this.mx = 0;
+    this.my = 0;
+    this.running = true;
+    this.staticRendered = false;
+
+    const w = this.wrap.clientWidth || window.innerWidth;
+    const h = this.wrap.clientHeight || window.innerHeight;
+    this.mobile = w < 900;
+
+    this.renderer = new THREE.WebGLRenderer({
+      canvas,
+      antialias: !this.mobile,
+      alpha: false,
+      powerPreference: 'high-performance'
+    });
+    this.renderer.setClearColor(0x030712, 1);
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, this.mobile ? 1.6 : 2));
+    this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    this.renderer.toneMappingExposure = 1.1;
+
+    this.scene = new THREE.Scene();
+    this.camera = new THREE.PerspectiveCamera(42, w / h, 0.1, 80);
+    this.camera.position.set(0, 0, 6.4);
+
+    this.rig = new THREE.Group();
+    this.scene.add(this.rig);
+
+    this.coreGroup = new THREE.Group();
+    this.rig.add(this.coreGroup);
+
+    // ---- AI brain point cloud (replaces the globe core, rings and satellites) ----
+    const field = createBrainField(this.mobile);
+    this.brainField = field;
+
+    this.MAX_WAVES = 6;
+    this.waves = Array.from({ length: this.MAX_WAVES }, () => new THREE.Vector4(0, 0, 0, -1000));
+    this.nextWave = 0;
+    this.brainTime = 0;
+
+    this.brainGroup = new THREE.Group();
+    this.brainGroup.scale.setScalar(0.97);
+    this.coreGroup.add(this.brainGroup);
+
+    this.brainMat = new THREE.ShaderMaterial({
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      uniforms: {
+        size: { value: this.mobile ? 0.019 : 0.02 },
+        scale: { value: 1 },
+        time: { value: 0 },
+        color: { value: new THREE.Color(0x2f8cff) },
+        signalColor: { value: new THREE.Color(0x8ce9ff) },
+        waves: { value: this.waves }
+      },
+      vertexShader: `
+        uniform float size, scale, time;
+        uniform vec4 waves[ ${this.MAX_WAVES} ];
+        attribute float shade;
+        varying float vLight, vHot;
+        void main() {
+          vec4 mv = modelViewMatrix * vec4( position, 1.0 );
+          float facing = dot( normalize( normalMatrix * normal ), normalize( - mv.xyz ) );
+          vHot = 0.0;
+          for ( int i = 0; i < ${this.MAX_WAVES}; i ++ ) {
+            float age = time - waves[ i ].w;
+            float d = distance( position, waves[ i ].xyz ) - age * 0.55;
+            vHot += exp( - d * d * 90.0 ) * exp( - age * 1.6 ) * step( 0.0, age );
+          }
+          vHot = min( vHot, 1.0 );
+          float depth = smoothstep( - 0.9, 0.7, mv.z - modelViewMatrix[ 3 ].z );
+          vLight = shade * mix( 0.06, 1.0, smoothstep( - 0.2, 0.7, facing ) ) * mix( 0.2, 1.0, depth );
+          gl_PointSize = size * ( 1.0 + vHot * 1.4 ) * scale / - mv.z;
+          gl_Position = projectionMatrix * mv;
+        }`,
+      fragmentShader: `
+        uniform vec3 color, signalColor;
+        varying float vLight, vHot;
+        void main() {
+          float d = length( gl_PointCoord - 0.5 );
+          if ( d > 0.5 ) discard;
+          vec3 c = mix( color, signalColor, vHot );
+          gl_FragColor = vec4( c, smoothstep( 0.5, 0.12, d ) * ( vLight * 0.85 + vHot * 0.9 ) );
+        }`
+    });
+    this.brainMesh = new THREE.Points(field.geometry, this.brainMat);
+    this.brainMesh.frustumCulled = false;
+    this.brainGroup.add(this.brainMesh);
+
+    // Widest the brain can appear as it rotates (used to keep a gap from the copy).
+    const bp = field.geometry.attributes.position.array;
+    let maxXZ = 0;
+    for (let i = 0; i < bp.length; i += 3) {
+      const d = Math.hypot(bp[i], bp[i + 2]);
+      if (d > maxXZ) maxXZ = d;
+    }
+    this.brainHalfExtent = maxXZ;
+
+    // neural filaments
+    this.brainLines = new THREE.LineSegments(
+      new THREE.BufferGeometry().setFromPoints(field.edges.flat()),
+      new THREE.LineBasicMaterial({ color: 0x4da6ff, transparent: true, opacity: 0.16, depthWrite: false, blending: THREE.AdditiveBlending })
+    );
+    this.brainGroup.add(this.brainLines);
+
+    // pulses running along the filaments
+    this.edgeCount = field.edges.length;
+    this.signalCount = Math.min(this.mobile ? 140 : 280, this.edgeCount);
+    this.signalSeeds = Array.from({ length: this.signalCount }, () => ({
+      e: Math.floor(Math.random() * this.edgeCount),
+      t: Math.random(),
+      v: THREE.MathUtils.randFloat(0.6, 1.6)
+    }));
+    this.signalGeo = new THREE.BufferGeometry();
+    this.signalGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(this.signalCount * 3), 3));
+    this.signalMat = new THREE.PointsMaterial({
+      color: 0x9beeff,
+      size: 0.055,
+      map: getGlowTexture(),
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending
+    });
+    this.signals = new THREE.Points(this.signalGeo, this.signalMat);
+    this.signals.frustumCulled = false;
+    this.brainGroup.add(this.signals);
+
+    // soft blue aura behind the brain
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: getGlowTexture(),
+      color: 0x1a5fd0,
+      transparent: true,
+      opacity: 0.24,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending
+    }));
+    halo.scale.setScalar(5.2);
+    this.halo = halo;
+    this.coreGroup.add(halo);
+
+    // Orbital particles
+    const count = this.mobile ? 1300 : 3800;
+    const geo = new THREE.BufferGeometry();
+    const pos = new Float32Array(count * 3);
+    const sizes = new Float32Array(count);
+    const seeds = new Float32Array(count);
+    const mixes = new Float32Array(count);
+    for (let i = 0; i < count; i += 1) {
+      const shell = i % 5 !== 0;
+      const r = shell ? 1.65 + Math.pow(Math.random(), 0.6) * 3.1 : 2.4 + Math.random() * 3.4;
+      const theta = Math.random() * Math.PI * 2;
+      const y = shell ? (Math.random() * 2 - 1) * 0.92 : (Math.random() * 2 - 1) * 0.22;
+      const rad = Math.sqrt(Math.max(0.001, 1 - y * y));
+      pos[i * 3] = Math.cos(theta) * rad * r;
+      pos[i * 3 + 1] = y * r;
+      pos[i * 3 + 2] = Math.sin(theta) * rad * r;
+      sizes[i] = 0.28 + Math.random() * 1.15;
+      seeds[i] = Math.random();
+      mixes[i] = Math.random();
+    }
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('aSize', new THREE.BufferAttribute(sizes, 1));
+    geo.setAttribute('aSeed', new THREE.BufferAttribute(seeds, 1));
+    geo.setAttribute('aMix', new THREE.BufferAttribute(mixes, 1));
+
+    this.particleMat = new THREE.ShaderMaterial({
+      uniforms: {
+        uTime: { value: 0 },
+        uPR: { value: this.renderer.getPixelRatio() },
+        uSize: { value: 1.22 }
+      },
+      vertexShader: `
+        attribute float aSize;
+        attribute float aSeed;
+        attribute float aMix;
+        uniform float uTime;
+        uniform float uPR;
+        uniform float uSize;
+        varying float vMix;
+        varying float vFade;
+        void main(){
+          vec3 p = position;
+          float ang = uTime * (0.025 + aSeed * 0.055);
+          float c = cos(ang);
+          float s = sin(ang);
+          p.xz = mat2(c, -s, s, c) * p.xz;
+          p.y += sin(uTime * 0.55 + aSeed * 6.2831) * 0.075;
+          vec4 mv = modelViewMatrix * vec4(p, 1.0);
+          gl_PointSize = aSize * uPR * uSize * (18.0 / max(0.8, -mv.z));
+          gl_Position = projectionMatrix * mv;
+          vMix = aMix;
+          vFade = smoothstep(7.5, 2.2, -mv.z);
+        }
+      `,
+      fragmentShader: `
+        varying float vMix;
+        varying float vFade;
+        void main(){
+          vec2 uv = gl_PointCoord - 0.5;
+          float d = length(uv);
+          float a = smoothstep(0.5, 0.03, d);
+          vec3 col = mix(vec3(0.12, 0.42, 1.0), vec3(0.45, 0.94, 1.0), vMix);
+          gl_FragColor = vec4(col, a * 0.9 * vFade);
+        }
+      `,
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending
+    });
+    this.particles = new THREE.Points(geo, this.particleMat);
+    this.rig.add(this.particles);
+
+    // Neural connection lines
+    const lineCount = this.mobile ? 40 : 90;
+    const linePos = new Float32Array(lineCount * 6);
+    for (let i = 0; i < lineCount; i += 1) {
+      const radius = 1.85 + Math.random() * 1.15;
+      const a = this.pointOnShell(radius);
+      const offset = new THREE.Vector3(
+        (Math.random() - 0.5) * 1.1,
+        (Math.random() - 0.5) * 1.1,
+        (Math.random() - 0.5) * 1.1
+      ).normalize().multiplyScalar(0.3 + Math.random() * 0.6);
+      const b = a.clone().add(offset).normalize().multiplyScalar(radius);
+      linePos.set([a.x, a.y, a.z, b.x, b.y, b.z], i * 6);
+    }
+    const lineGeo = new THREE.BufferGeometry();
+    lineGeo.setAttribute('position', new THREE.BufferAttribute(linePos, 3));
+    this.lines = new THREE.LineSegments(
+      lineGeo,
+      new THREE.LineBasicMaterial({ color: 0x3b8cff, transparent: true, opacity: 0.13, blending: THREE.AdditiveBlending, depthWrite: false })
+    );
+    this.rig.add(this.lines);
+
+    this.composer = null;
+    if (!this.mobile) {
+      try {
+        this.composer = new EffectComposer(this.renderer);
+        this.composer.addPass(new RenderPass(this.scene, this.camera));
+        this.bloom = new UnrealBloomPass(new THREE.Vector2(w, h), 0.34, 0.6, 0.5);
+        this.composer.addPass(this.bloom);
+        this.composer.addPass(new OutputPass());
+      } catch (err) {
+        this.composer = null;
+      }
+    }
+
+    this.layout();
+    this.resize();
+    this.bind();
+    this.intro = !reducedMotion;
+  }
+
+  pointOnShell(radius) {
+    const v = new THREE.Vector3(
+      Math.random() * 2 - 1,
+      Math.random() * 2 - 1,
+      Math.random() * 2 - 1
+    );
+    if (v.lengthSq() < 0.01) v.set(0, 1, 0);
+    return v.normalize().multiplyScalar(radius);
+  }
+
+  bind() {
+    this.onPointer = (e) => {
+      if (e.pointerType === 'touch') return;
+      this.tx = (e.clientX / window.innerWidth) * 2 - 1;
+      this.ty = (e.clientY / window.innerHeight) * 2 - 1;
+    };
+    window.addEventListener('pointermove', this.onPointer, { passive: true });
+
+    // tap / click the brain to fire a neural burst
+    this.raycaster = new THREE.Raycaster();
+    this.raycaster.params.Points.threshold = 0.035;
+    this.downPos = new THREE.Vector2();
+    this.onPointerDown = (e) => this.downPos.set(e.clientX, e.clientY);
+    this.onPointerUp = (e) => {
+      if (!this.brainMesh || !this.wrap.contains(e.target)) return;
+      if (this.downPos.distanceTo(new THREE.Vector2(e.clientX, e.clientY)) > 6) return; // it was a drag
+      const rect = this.renderer.domElement.getBoundingClientRect();
+      this.raycaster.setFromCamera(
+        new THREE.Vector2(
+          ((e.clientX - rect.left) / rect.width) * 2 - 1,
+          1 - ((e.clientY - rect.top) / rect.height) * 2
+        ),
+        this.camera
+      );
+      const hit = this.raycaster.intersectObject(this.brainMesh, false)[0];
+      if (hit && hit.point) this.fireBrain(this.brainMesh.worldToLocal(hit.point.clone()));
+    };
+    this.renderer.domElement.addEventListener('pointerdown', this.onPointerDown);
+    this.renderer.domElement.addEventListener('pointerup', this.onPointerUp);
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => {
+        entries.forEach((entry) => { this.visible = entry.isIntersecting; });
+      }, { rootMargin: '100px' }).observe(this.wrap);
+    }
+    this.onResize = () => this.resize();
+    window.addEventListener('resize', this.onResize);
+  }
+
+  layout() {
+    const w = this.wrap.clientWidth || window.innerWidth;
+    const h = this.wrap.clientHeight || window.innerHeight;
+    this.mobile = w < 960;
+    if (this.mobile && h < 540 && w > h) {
+      // Phones held sideways: keep the desktop "copy left / core right" split.
+      this.rig.position.set(3.25, 0.15, 0);
+      this.rig.scale.setScalar(0.7);
+      this.camera.position.z = 9.8;
+    } else if (this.mobile) {
+      // Scale the brain so it occupies a predictable slice of the screen width
+      // and clears the fixed nav at every phone size.
+      const target = clamp(w * 0.62, 180, w < 600 ? 260 : 430);
+      const tuned = w < 340 ? Math.min(target, 170) : target;
+      const z = 9.8;
+      const visibleH = 2 * Math.tan((42 * Math.PI) / 360) * z; // 7.52 world units
+      const s = Math.min(0.8, (tuned * visibleH) / (3.1 * h));
+      this.rig.position.set(0, 1.75, 0);
+      this.rig.scale.setScalar(s);
+      this.camera.position.z = z;
+    } else {
+      // Desktop: measure the inked right edge of the copy, then place the brain far
+      // enough right that a clear gap always separates text from brain.
+      const z = w < 1180 ? 6.9 : 6.6;
+      this.camera.position.z = z;
+
+      const focal = (h / 2) / Math.tan((42 * Math.PI) / 360);
+      const pxPerWorld = focal / z;            // at the brain's mid plane
+      const pxPerWorldFront = focal / (z - 1.2); // nearest slice of the rotated brain
+      const gapPx = w < 1200 ? 32 : 40;
+      const marginPx = 32;
+
+      // Union of the rendered text boxes — not the (much wider) copy column.
+      const hero = this.wrap.parentElement;
+      const canvasRect = this.renderer.domElement.getBoundingClientRect();
+      let copyRight = w * 0.5;
+      if (hero) {
+        let maxRight = 0;
+        ['.hero-title', '.hero-sub', '.hero-cta', '.status-pill', '.eyebrow'].forEach((sel) => {
+          const el = hero.querySelector(sel);
+          if (!el) return;
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const r = range.getBoundingClientRect();
+          if (r.width) maxRight = Math.max(maxRight, r.right);
+        });
+        if (!maxRight) maxRight = hero.querySelector('.hero-copy').getBoundingClientRect().right;
+        copyRight = maxRight - canvasRect.left;
+      }
+
+      const halfUnit = this.brainHalfExtent * 0.97 * pxPerWorldFront; // screen half-width per unit rig scale
+      let rigScale = w < 1180 ? 0.92 : 1;
+      const room = (w - marginPx) - (copyRight + gapPx);
+      if (room < 2 * halfUnit * rigScale) rigScale = Math.max(0.55, room / (2 * halfUnit));
+      const halfPx = halfUnit * rigScale;
+
+      this.rig.position.set((copyRight + gapPx + halfPx - w / 2) / pxPerWorld, 0.12, 0);
+      this.rig.scale.setScalar(rigScale);
+    }
+    this.camera.updateProjectionMatrix();
+  }
+
+  resize() {
+    const w = this.wrap.clientWidth || window.innerWidth;
+    const h = this.wrap.clientHeight || window.innerHeight;
+    if (!w || !h) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, w < 900 ? 1.6 : 2);
+    this.renderer.setPixelRatio(dpr);
+    this.renderer.setSize(w, h, false);
+    this.camera.aspect = w / h;
+    this.camera.updateProjectionMatrix();
+    if (this.composer) {
+      this.composer.setPixelRatio(dpr);
+      this.composer.setSize(w, h);
+    }
+    if (this.particleMat) this.particleMat.uniforms.uPR.value = dpr;
+    if (this.brainMat) {
+      this.brainMat.uniforms.scale.value = this.renderer.domElement.height / (2 * Math.tan(THREE.MathUtils.degToRad(this.camera.fov / 2)));
+    }
+    this.layout();
+    this.staticRendered = false;
+  }
+
+  playIntro() {
+    if (!gsap || reducedMotion) return;
+    gsap.from(this.rig.scale, { x: 0.5, y: 0.5, z: 0.5, duration: 2.4, ease: 'power3.out' });
+    gsap.from(this.rig.rotation, { y: -0.55, duration: 2.8, ease: 'power3.out' });
+    gsap.from(this.halo.material, { opacity: 0, duration: 2.2, ease: 'power2.out', delay: 0.2 });
+  }
+
+  fireBrain(origin) {
+    if (!this.brainField || !this.brainField.nodes.length) return;
+    const p = origin || this.brainField.nodes[Math.floor(Math.random() * this.brainField.nodes.length)];
+    this.waves[this.nextWave].set(p.x, p.y, p.z, this.brainTime);
+    this.nextWave = (this.nextWave + 1) % this.MAX_WAVES;
+  }
+
+  update(t, dt) {
+    if (!this.visible || PAGE.hidden || !this.running) return;
+    if (reducedMotion && this.staticRendered) return;
+    this.mx += (this.tx - this.mx) * 0.045 * dt;
+    this.my += (this.ty - this.my) * 0.045 * dt;
+
+    this.brainMat.uniforms.time.value = this.brainTime;
+    this.particleMat.uniforms.uTime.value = t;
+
+    this.brainTime += dt;
+    if (Math.random() < 1.1 * dt) this.fireBrain();
+
+    this.brainGroup.rotation.y = t * 0.075 + this.mx * 0.32;
+    this.brainGroup.rotation.x = Math.sin(t * 0.12) * 0.1 + this.my * 0.2;
+
+    const sp = this.signalGeo.attributes.position;
+    for (let i = 0; i < this.signalCount; i += 1) {
+      const sig = this.signalSeeds[i];
+      sig.t += sig.v * dt;
+      if (sig.t > 1) {
+        sig.t = 0;
+        sig.e = Math.floor(Math.random() * this.edgeCount);
+      }
+      const edge = this.brainField.edges[sig.e];
+      if (!edge) continue;
+      const a = edge[0];
+      const b = edge[1];
+      sp.setXYZ(i, a.x + (b.x - a.x) * sig.t, a.y + (b.y - a.y) * sig.t, a.z + (b.z - a.z) * sig.t);
+    }
+    sp.needsUpdate = true;
+
+    this.halo.scale.setScalar(5.2 + Math.sin(t * 0.9) * 0.22);
+    this.brainLines.material.opacity = 0.15 + Math.sin(t * 0.7) * 0.04;
+
+    this.particles.rotation.y = t * 0.018;
+    this.lines.rotation.y = t * 0.014;
+
+    const amp = this.mobile ? 0.35 : 0.5;
+    this.camera.position.x = this.mx * amp;
+    this.camera.position.y = -this.scroll * 0.9 - this.my * amp * 0.55;
+    this.camera.lookAt(this.rig.position.x * 0.1, this.rig.position.y * 0.15 + 0.1, 0);
+
+    if (this.composer) this.composer.render();
+    else this.renderer.render(this.scene, this.camera);
+    if (reducedMotion) this.staticRendered = true;
+  }
+}
+
+/* ------------------------------------------------------------
+   ECOSYSTEM SCENE
+   ------------------------------------------------------------ */
+
+const AGENTS = [
+  { name: 'Research Agent', desc: 'Scans academic, market, and internal sources, reconciles conflicting evidence, and returns a cited brief you can defend.', tags: ['Literature', 'Due diligence', 'Citations'] },
+  { name: 'Coding Agent', desc: 'Writes, reviews, and ships production code inside your repository — with tests, migrations, and a reviewable diff for every change.', tags: ['Engineering', 'Review', 'CI/CD'] },
+  { name: 'Data Agent', desc: 'Models messy data, runs the analysis, and explains the result in language your board can act on — queries included.', tags: ['Analytics', 'Modelling', 'Forecasting'] },
+  { name: 'Automation Agent', desc: 'Operates the tools your business already runs on, handles exceptions, and keeps multi-step processes moving without supervision.', tags: ['Ops', 'Integrations', 'Exception handling'] },
+  { name: 'Creative Agent', desc: 'Develops concepts, copy, and visual directions in your brand voice, then adapts them across channels and markets.', tags: ['Brand', 'Campaigns', 'Localisation'] },
+  { name: 'Business Agent', desc: 'Monitors pipeline, contracts, and performance, then prepares the decision brief before the meeting begins.', tags: ['Strategy', 'Reporting', 'Forecasting'] }
+];
+
+class EcosystemScene {
+  constructor(canvas, onActive) {
+    this.canvas = canvas;
+    this.wrap = canvas.parentElement;
+    this.onActive = onActive;
+    this.visible = true;
+    this.selected = 0;
+    this.hovered = -1;
+    this.pointer = new THREE.Vector2(-2, -2);
+    this.rayDirty = false;
+    this.t = 0;
+    this.mx = 0;
+    this.my = 0;
+    this.tx = 0;
+    this.ty = 0;
+    this.isMobile = this.wrap.clientWidth < 960;
+    this.nodeRadius = this.isMobile ? 2.62 : 3.02;
+
+    const w = canvas.clientWidth || 600;
+    const h = canvas.clientHeight || 520;
+
+    this.renderer = new THREE.WebGLRenderer({ canvas, antialias: !this.isMobile, alpha: true, powerPreference: 'high-performance' });
+    this.renderer.setClearColor(0x000000, 0);
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, this.isMobile ? 1.5 : 1.9));
+    this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    this.renderer.toneMappingExposure = 1.15;
+
+    this.scene = new THREE.Scene();
+    this.camera = new THREE.PerspectiveCamera(40, w / h, 0.1, 60);
+    this.camera.position.set(0, 1.15, 9.2);
+    this.camera.lookAt(0, 0, 0);
+
+    this.raycaster = new THREE.Raycaster();
+    this.orbit = new THREE.Group();
+    this.orbit.rotation.x = 0.26;
+    this.scene.add(this.orbit);
+
+    // star dust
+    const starGeo = new THREE.BufferGeometry();
+    const starPos = new Float32Array(520 * 3);
+    for (let i = 0; i < 520; i += 1) {
+      const r = 5 + Math.random() * 14;
+      const th = Math.random() * Math.PI * 2;
+      const ph = Math.acos(Math.random() * 2 - 1);
+      starPos[i * 3] = Math.sin(ph) * Math.cos(th) * r;
+      starPos[i * 3 + 1] = Math.cos(ph) * r * 0.6;
+      starPos[i * 3 + 2] = Math.sin(ph) * Math.sin(th) * r;
+    }
+    starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+    this.scene.add(new THREE.Points(starGeo, new THREE.PointsMaterial({
+      color: 0x7fb8ff,
+      size: 0.035,
+      transparent: true,
+      opacity: 0.55,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending
+    })));
+
+    // central core
+    this.core = new THREE.Group();
+    this.orbit.add(this.core);
+    this.coreSolid = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(0.46, 3),
+      new THREE.MeshBasicMaterial({ color: 0x2277c8, transparent: true, opacity: 0.38, blending: THREE.AdditiveBlending, depthWrite: false })
+    );
+    this.core.add(this.coreSolid);
+    this.coreWire = new THREE.LineSegments(
+      new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(0.72, 1)),
+      new THREE.LineBasicMaterial({ color: 0x5aa8ff, transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending, depthWrite: false })
+    );
+    this.core.add(this.coreWire);
+    this.coreHalo = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: getGlowTexture(), color: 0x2d86ff, transparent: true, opacity: 0.95, depthWrite: false, blending: THREE.AdditiveBlending
+    }));
+    this.coreHalo.scale.setScalar(3.6);
+    this.core.add(this.coreHalo);
+    this.coreInner = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: getGlowTexture(), color: 0xe4f9ff, transparent: true, opacity: 0.5, depthWrite: false, blending: THREE.AdditiveBlending
+    }));
+    this.coreInner.scale.setScalar(1.9);
+    this.core.add(this.coreInner);
+    this.coreRing = new THREE.Mesh(
+      new THREE.TorusGeometry(0.95, 0.006, 3, 160),
+      new THREE.MeshBasicMaterial({ color: 0x00d4ff, transparent: true, opacity: 0.32, depthWrite: false, blending: THREE.AdditiveBlending })
+    );
+    this.coreRing.rotation.x = 1.2;
+    this.core.add(this.coreRing);
+
+    // orbit path
+    const orbitPts = [];
+    for (let i = 0; i <= 180; i += 1) {
+      const a = (i / 180) * Math.PI * 2;
+      orbitPts.push(new THREE.Vector3(Math.cos(a), 0, Math.sin(a)));
+    }
+    const orbitGeo = new THREE.BufferGeometry().setFromPoints(orbitPts);
+    this.orbitPath = new THREE.Line(orbitGeo, new THREE.LineBasicMaterial({
+      color: 0x3a7fd0, transparent: true, opacity: 0.14, depthWrite: false
+    }));
+    this.orbitPath.scale.setScalar(this.nodeRadius);
+    this.orbit.add(this.orbitPath);
+
+    const NODE_COLORS = [0x00d4ff, 0x4a9dff, 0x00d4ff, 0x6ab8ff, 0x00d4ff, 0x4a9dff];
+    const NODE_R = this.nodeRadius;
+    const streamGeo = new THREE.BufferGeometry();
+    const streamT = new Float32Array(30);
+    const streamSize = new Float32Array(30);
+    for (let i = 0; i < 30; i += 1) {
+      streamT[i] = i / 30;
+      streamSize[i] = 0.6 + Math.random() * 1.4;
+    }
+    streamGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(30 * 3), 3));
+    streamGeo.setAttribute('aT', new THREE.BufferAttribute(streamT, 1));
+    streamGeo.setAttribute('aSize', new THREE.BufferAttribute(streamSize, 1));
+
+    this.nodes = [];
+    for (let i = 0; i < 6; i += 1) {
+      const angle = (i / 6) * Math.PI * 2 - Math.PI / 2;
+      const group = new THREE.Group();
+      group.position.set(Math.cos(angle) * NODE_R, 0, Math.sin(angle) * NODE_R);
+
+      const color = NODE_COLORS[i];
+      const solid = new THREE.Mesh(
+        new THREE.OctahedronGeometry(0.155, 0),
+        new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.62, blending: THREE.AdditiveBlending, depthWrite: false })
+      );
+      const wire = new THREE.LineSegments(
+        new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(0.34, 0)),
+        new THREE.LineBasicMaterial({ color: 0x7cc8ff, transparent: true, opacity: 0.22, blending: THREE.AdditiveBlending, depthWrite: false })
+      );
+      const halo = new THREE.Sprite(new THREE.SpriteMaterial({
+        map: getGlowTexture(), color, transparent: true, opacity: 0.26, depthWrite: false, blending: THREE.AdditiveBlending
+      }));
+      halo.scale.setScalar(1.15);
+      const hit = new THREE.Mesh(
+        new THREE.SphereGeometry(0.62, 12, 8),
+        new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false })
+      );
+      hit.userData.index = i;
+
+      group.add(solid, wire, halo, hit);
+      this.orbit.add(group);
+
+      const lineGeo = new THREE.BufferGeometry();
+      lineGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(6), 3));
+      const line = new THREE.Line(lineGeo, new THREE.LineBasicMaterial({
+        color, transparent: true, opacity: 0.17, blending: THREE.AdditiveBlending, depthWrite: false
+      }));
+      this.orbit.add(line);
+
+      const streamMat = new THREE.ShaderMaterial({
+        uniforms: {
+          uTime: { value: 0 },
+          uStart: { value: new THREE.Vector3() },
+          uEnd: { value: new THREE.Vector3() },
+          uActive: { value: 0 },
+          uOffset: { value: i * 0.19 }
+        },
+        vertexShader: `
+          attribute float aT;
+          attribute float aSize;
+          uniform float uTime;
+          uniform vec3 uStart;
+          uniform vec3 uEnd;
+          uniform float uOffset;
+          varying float vA;
+          void main(){
+            float t = fract(aT + uTime * 0.085 + uOffset);
+            vec3 p = mix(uStart, uEnd, t);
+            p.y += sin(t * 3.14159) * 0.09;
+            vec4 mv = modelViewMatrix * vec4(p, 1.0);
+            gl_PointSize = aSize * (22.0 / max(1.0, -mv.z));
+            gl_Position = projectionMatrix * mv;
+            vA = sin(t * 3.14159);
+          }
+        `,
+        fragmentShader: `
+          varying float vA;
+          uniform float uActive;
+          void main(){
+            vec2 uv = gl_PointCoord - 0.5;
+            float d = length(uv);
+            float a = smoothstep(0.5, 0.05, d) * vA * (0.28 + uActive * 0.72);
+            gl_FragColor = vec4(mix(vec3(0.2, 0.55, 1.0), vec3(0.6, 0.96, 1.0), vA), a);
+          }
+        `,
+        transparent: true,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending
+      });
+      const stream = new THREE.Points(streamGeo, streamMat);
+      stream.frustumCulled = false;
+      this.orbit.add(stream);
+
+      this.nodes.push({
+        group, solid, wire, halo, hit, line, stream, streamMat,
+        color, angle, phase: Math.random() * Math.PI * 2,
+        dir: i % 2 === 0 ? 1 : -1,
+        active: 0
+      });
+    }
+
+    this.resize();
+    this.bind();
+  }
+
+  bind() {
+    const el = this.renderer.domElement;
+    el.addEventListener('pointermove', (e) => {
+      if (e.pointerType === 'touch') return;
+      const r = el.getBoundingClientRect();
+      this.pointer.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+      this.rayDirty = true;
+      this.tx = this.pointer.x;
+      this.ty = this.pointer.y;
+    }, { passive: true });
+    el.addEventListener('pointerleave', () => {
+      this.setHovered(-1);
+      this.tx = 0;
+      this.ty = 0;
+    });
+    el.addEventListener('pointerdown', (e) => {
+      const r = el.getBoundingClientRect();
+      this.pointer.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+      const hit = this.pick();
+      if (hit !== null) this.select(hit);
+      else this.select(0);
+    });
+
+    this.onResize = () => this.resize();
+    window.addEventListener('resize', this.onResize);
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => {
+        entries.forEach((entry) => { this.visible = entry.isIntersecting; });
+      }, { rootMargin: '80px' }).observe(this.wrap);
+    }
+  }
+
+  pick() {
+    // Screen-space nearest node: avoids a nearer node's fat hit-sphere
+    // stealing taps aimed at a neighbour behind it on small canvases.
+    const rect = this.renderer.domElement.getBoundingClientRect();
+    let best = null;
+    let bestDist = Infinity;
+    for (let i = 0; i < this.nodes.length; i += 1) {
+      const v = this.nodes[i].group.getWorldPosition(new THREE.Vector3()).project(this.camera);
+      const dx = (v.x - this.pointer.x) * rect.width * 0.5;
+      const dy = (v.y - this.pointer.y) * rect.height * 0.5;
+      const d = Math.hypot(dx, dy);
+      if (d < bestDist) { bestDist = d; best = i; }
+    }
+    const limit = Math.max(26, Math.min(rect.width, rect.height) * 0.14);
+    return bestDist <= limit ? best : null;
+  }
+
+  setHovered(i) {
+    if (this.hovered === i) return;
+    this.hovered = i;
+    const active = i >= 0 ? i : this.selected;
+    if (this.onActive) this.onActive(active);
+  }
+
+  select(i) {
+    this.selected = i;
+    if (this.hovered < 0 && this.onActive) this.onActive(i);
+    this.rayDirty = false;
+  }
+
+  resize() {
+    const w = this.canvas.clientWidth || this.wrap.clientWidth || 600;
+    const h = this.canvas.clientHeight || this.wrap.clientHeight || 520;
+    if (!w || !h) return;
+    this.isMobile = w < 960;
+    this.nodeRadius = this.isMobile ? 2.35 : 3.02;
+    this.orbitPath.scale.setScalar(this.nodeRadius);
+    this.orbit.rotation.x = this.isMobile ? 0.82 : 0.26;
+    // Match the tap target to the new scale (hit sphere base radius 0.62).
+    const hitScale = this.isMobile ? 1.45 : 1;
+    this.nodes.forEach((n) => n.hit.scale.setScalar(hitScale));
+    const dpr = Math.min(window.devicePixelRatio || 1, this.isMobile ? 1.6 : 1.9);
+    this.renderer.setPixelRatio(dpr);
+    this.renderer.setSize(w, h, false);
+    this.camera.aspect = w / h;
+    if (this.isMobile) {
+      // Fit the tilted orbit (plus node halos) inside the canvas with margin.
+      const tilt = this.orbit.rotation.x;
+      const fitW = 2 * this.nodeRadius + 1.15;
+      const fitV = 2 * this.nodeRadius * Math.sin(tilt) + 1.35;
+      const k = 2 * Math.tan((20 * Math.PI) / 180) * 0.80;
+      this.orbit.position.y = 0.42;
+      const zW = (fitW * h) / (k * w);
+      const zV = fitV / k;
+      this.camera.position.z = Math.max(7.2, zW, zV);
+      this.camera.position.y = 2.15;
+    } else {
+      this.orbit.position.y = 0;
+      this.camera.position.z = 8.6;
+      this.camera.position.y = 1.15;
+    }
+    this.camera.updateProjectionMatrix();
+  }
+
+  update(t, dt) {
+    if (!this.visible || PAGE.hidden) return;
+    if (reducedMotion && this.staticRendered) return;
+    this.t = t;
+    if (this.rayDirty && this.visible) {
+      this.rayDirty = false;
+      const hit = this.pick();
+      this.setHovered(hit === null ? -1 : hit);
+    }
+
+    this.mx += (this.tx - this.mx) * 0.05 * dt;
+    this.my += (this.ty - this.my) * 0.05 * dt;
+
+    const active = this.hovered >= 0 ? this.hovered : this.selected;
+
+    this.core.rotation.y = t * 0.1;
+    this.core.rotation.x = Math.sin(t * 0.2) * 0.1;
+    this.coreSolid.scale.setScalar(1 + Math.sin(t * 2.4) * 0.07);
+    this.coreWire.rotation.y = -t * 0.16;
+    this.coreRing.rotation.z = t * 0.2;
+    this.coreHalo.scale.setScalar(3.6 + Math.sin(t * 1.4) * 0.22);
+    this.coreInner.scale.setScalar(1.9 + Math.sin(t * 2.2) * 0.16);
+    this.orbitPath.rotation.y = 0;
+
+    this.nodes.forEach((node, i) => {
+      const ang = node.angle + t * 0.055 * node.dir;
+      const y = Math.sin(t * 0.7 + node.phase) * 0.17;
+      const x = Math.cos(ang) * this.nodeRadius;
+      const z = Math.sin(ang) * this.nodeRadius;
+      node.group.position.set(x, y, z);
+      node.solid.rotation.y += 0.012 * dt;
+      node.solid.rotation.x += 0.007 * dt;
+      node.wire.rotation.y -= 0.006 * dt;
+
+      const target = i === active ? 1 : 0;
+      node.active += (target - node.active) * 0.08 * dt;
+      const scale = 1 + node.active * 0.42;
+      node.group.scale.setScalar(scale);
+      node.halo.material.opacity = 0.22 + node.active * 0.6;
+      node.wire.material.opacity = 0.16 + node.active * 0.5;
+      node.solid.material.opacity = 0.55 + node.active * 0.4;
+      node.line.material.opacity = 0.14 + node.active * 0.44;
+      node.streamMat.uniforms.uActive.value = node.active;
+      node.streamMat.uniforms.uTime.value = t;
+
+      const pos = node.line.geometry.attributes.position;
+      pos.setXYZ(0, 0, 0, 0);
+      pos.setXYZ(1, x, y, z);
+      pos.needsUpdate = true;
+      node.streamMat.uniforms.uStart.value.set(0, 0, 0);
+      node.streamMat.uniforms.uEnd.value.set(x, y, z);
+    });
+
+    this.camera.position.x = this.mx * 0.55;
+    this.camera.position.y = (this.isMobile ? 2.15 : 1.15) - this.my * 0.35;
+    this.camera.lookAt(0, 0.05, 0);
+
+    this.renderer.render(this.scene, this.camera);
+    if (reducedMotion) this.staticRendered = true;
+  }
+}
+
+/* ------------------------------------------------------------
+   FINAL CTA SCENE
+   ------------------------------------------------------------ */
+
+class CtaScene {
+  constructor(canvas) {
+    this.canvas = canvas;
+    this.wrap = canvas.parentElement;
+    this.visible = true;
+    this.isMobile = window.innerWidth < 720;
+    const w = this.wrap.clientWidth || window.innerWidth;
+    const h = this.wrap.clientHeight || window.innerHeight;
+
+    this.renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' });
+    this.renderer.setClearColor(0x000000, 0);
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, this.isMobile ? 1.4 : 1.75));
+    this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    this.renderer.toneMappingExposure = 1.2;
+
+    this.scene = new THREE.Scene();
+    this.camera = new THREE.PerspectiveCamera(40, w / h, 0.1, 60);
+    this.camera.position.set(0, 0, 7);
+
+    this.core = new THREE.Group();
+    this.scene.add(this.core);
+    this.coreSphere = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(0.78, 4),
+      new THREE.MeshBasicMaterial({ color: 0x0b6cff, transparent: true, opacity: 0.9, blending: THREE.AdditiveBlending, depthWrite: false })
+    );
+    this.core.add(this.coreSphere);
+    this.coreWire = new THREE.LineSegments(
+      new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(1.05, 1)),
+      new THREE.LineBasicMaterial({ color: 0x4b9dff, transparent: true, opacity: 0.36, blending: THREE.AdditiveBlending, depthWrite: false })
+    );
+    this.core.add(this.coreWire);
+    this.halo = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: getGlowTexture(), color: 0x258bff, transparent: true, opacity: 0.95, depthWrite: false, blending: THREE.AdditiveBlending
+    }));
+    this.halo.scale.setScalar(4.9);
+    this.halo.material.opacity = 0.7;
+    this.core.add(this.halo);
+    this.atmo = new THREE.Mesh(
+      new THREE.SphereGeometry(1.16, 40, 28),
+      new THREE.ShaderMaterial({
+        uniforms: {
+          uColor: { value: new THREE.Color(0x4cc6ff) },
+          uPower: { value: 1.9 },
+          uOpacity: { value: 0.3 }
+        },
+        vertexShader: GLOW_VERT,
+        fragmentShader: GLOW_FRAG,
+        transparent: true,
+        depthWrite: false,
+        side: THREE.FrontSide,
+        blending: THREE.AdditiveBlending
+      })
+    );
+    this.core.add(this.atmo);
+    this.inner = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: getGlowTexture(), color: 0xbdefff, transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending
+    }));
+    this.inner.scale.setScalar(1.6);
+    this.core.add(this.inner);
+    this.ring = new THREE.Mesh(
+      new THREE.TorusGeometry(1.55, 0.006, 3, 180),
+      new THREE.MeshBasicMaterial({ color: 0x00d4ff, transparent: true, opacity: 0.4, depthWrite: false, blending: THREE.AdditiveBlending })
+    );
+    this.ring.rotation.x = 1.25;
+    this.core.add(this.ring);
+
+    const count = this.isMobile ? 900 : 2400;
+    const geo = new THREE.BufferGeometry();
+    const pos = new Float32Array(count * 3);
+    const seed = new Float32Array(count);
+    const size = new Float32Array(count);
+    for (let i = 0; i < count; i += 1) {
+      const v = new THREE.Vector3(Math.random() * 2 - 1, Math.random() * 2 - 1, Math.random() * 2 - 1);
+      if (v.lengthSq() < 0.01) v.set(1, 0, 0);
+      v.normalize().multiplyScalar(2.2 + Math.random() * 4.6);
+      pos[i * 3] = v.x;
+      pos[i * 3 + 1] = v.y;
+      pos[i * 3 + 2] = v.z;
+      seed[i] = Math.random();
+      size[i] = 0.4 + Math.random() * 1.5;
+    }
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('aSeed', new THREE.BufferAttribute(seed, 1));
+    geo.setAttribute('aSize', new THREE.BufferAttribute(size, 1));
+
+    this.particleMat = new THREE.ShaderMaterial({
+      uniforms: { uTime: { value: 0 }, uPR: { value: this.renderer.getPixelRatio() } },
+      vertexShader: `
+        attribute float aSeed;
+        attribute float aSize;
+        uniform float uTime;
+        uniform float uPR;
+        varying float vA;
+        void main(){
+          float life = fract(aSeed + uTime * 0.055);
+          float r = mix(6.4, 0.72, pow(life, 1.8));
+          vec3 p = normalize(position) * r;
+          float ang = uTime * 0.06 + aSeed * 2.0;
+          float c = cos(ang);
+          float s = sin(ang);
+          p.xz = mat2(c, -s, s, c) * p.xz;
+          vec4 mv = modelViewMatrix * vec4(p, 1.0);
+          gl_PointSize = aSize * uPR * (26.0 / max(0.8, -mv.z)) * (1.0 - life * 0.45);
+          gl_Position = projectionMatrix * mv;
+          vA = smoothstep(0.0, 0.1, life) * (1.0 - pow(life, 4.0));
+        }
+      `,
+      fragmentShader: `
+        varying float vA;
+        void main(){
+          vec2 uv = gl_PointCoord - 0.5;
+          float d = length(uv);
+          float a = smoothstep(0.5, 0.02, d);
+          vec3 col = mix(vec3(0.1, 0.45, 1.0), vec3(0.75, 0.97, 1.0), vA);
+          gl_FragColor = vec4(col, a * vA * 0.9);
+        }
+      `,
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending
+    });
+    this.particles = new THREE.Points(geo, this.particleMat);
+    this.scene.add(this.particles);
+
+    this.resize();
+    this.bind();
+  }
+
+  bind() {
+    this.onResize = () => this.resize();
+    window.addEventListener('resize', this.onResize);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => {
+        entries.forEach((entry) => { this.visible = entry.isIntersecting; });
+      }, { rootMargin: '100px' }).observe(this.wrap);
+    }
+  }
+
+  resize() {
+    const w = this.wrap.clientWidth || window.innerWidth;
+    const h = this.wrap.clientHeight || window.innerHeight;
+    if (!w || !h) return;
+    this.renderer.setSize(w, h, false);
+    this.camera.aspect = w / h;
+    this.camera.position.z = w < 720 ? 8.6 : 7;
+    this.camera.updateProjectionMatrix();
+    this.staticRendered = false;
+  }
+
+  update(t) {
+    if (!this.visible || PAGE.hidden) return;
+    if (reducedMotion && this.staticRendered) return;
+    this.coreSphere.rotation.y = t * 0.12;
+    this.coreSphere.rotation.x = Math.sin(t * 0.2) * 0.1;
+    this.coreWire.rotation.y = -t * 0.08;
+    this.ring.rotation.z = t * 0.12;
+    this.halo.scale.setScalar(4.9 + Math.sin(t * 1.1) * 0.28);
+    this.inner.scale.setScalar(1.6 + Math.sin(t * 2.2) * 0.1);
+    this.particles.rotation.y = t * 0.03;
+    this.particleMat.uniforms.uTime.value = t;
+    this.renderer.render(this.scene, this.camera);
+    if (reducedMotion) this.staticRendered = true;
+  }
+}
+
+/* ------------------------------------------------------------
+   Boot scenes + shared ticker
+   ------------------------------------------------------------ */
+
+const scenes = [];
+let heroScene = null;
+let ecoScene = null;
+let ctaScene = null;
+
+function bootScenes() {
+  if (!WEBGL) return;
+
+  const heroCanvas = $('#heroScene');
+  if (heroCanvas) {
+    try {
+      heroScene = new HeroScene(heroCanvas);
+      scenes.push(heroScene);
+      if (!reducedMotion && HAS_MOTION) {
+        ScrollTrigger.create({
+          trigger: '.hero',
+          start: 'top top',
+          end: 'bottom top',
+          onUpdate: (self) => { if (heroScene) heroScene.scroll = self.progress; }
+        });
+        heroScene.playIntro();
+      } else {
+        heroScene.update(0, 1);
+      }
+    } catch (err) { heroScene = null; }
+  }
+
+  const ecoCanvas = $('#ecoScene');
+  if (ecoCanvas) {
+    try {
+      ecoScene = new EcosystemScene(ecoCanvas, updateAgentUI);
+      scenes.push(ecoScene);
+      if (reducedMotion) ecoScene.update(0, 1);
+    } catch (err) { ecoScene = null; }
+  }
+
+  const ctaCanvas = $('#ctaScene');
+  if (ctaCanvas) {
+    try {
+      ctaScene = new CtaScene(ctaCanvas);
+      scenes.push(ctaScene);
+      if (reducedMotion) ctaScene.update(0);
+    } catch (err) { ctaScene = null; }
+  }
+
+  const loop = (t, dtMs) => {
+    const dt = clamp(dtMs / 16.667, 0.2, 3);
+    for (let i = 0; i < scenes.length; i += 1) scenes[i].update(t, dt);
+  };
+
+  // Exposed for QA: confirms live particle counts and DPR caps on device.
+  window.__noetic = {
+    hero: heroScene, eco: ecoScene, cta: ctaScene,
+    stats: {
+      heroParticles: heroScene && heroScene.particles ? heroScene.particles.geometry.attributes.position.count : 0,
+      heroDpr: heroScene ? heroScene.renderer.getPixelRatio() : 0,
+      ecoDpr: ecoScene ? ecoScene.renderer.getPixelRatio() : 0,
+      ctaParticles: ctaScene && ctaScene.particles ? ctaScene.particles.geometry.attributes.position.count : 0,
+      ctaDpr: ctaScene ? ctaScene.renderer.getPixelRatio() : 0
+    }
+  };
+
+  if (gsap) {
+    gsap.ticker.add((time, deltaTime) => loop(time, deltaTime));
+  } else {
+    let prev = performance.now();
+    const raf = (now) => {
+      loop(now / 1000, now - prev);
+      prev = now;
+      window.requestAnimationFrame(raf);
+    };
+    window.requestAnimationFrame(raf);
+  }
+}
+
+/* ------------------------------------------------------------
+   Agent ecosystem UI <-> scene
+   ------------------------------------------------------------ */
+
+const agentButtons = $$('.agent-btn');
+const ecoPanelId = $('#ecoPanelId');
+const ecoPanelTitle = $('#ecoPanelTitle');
+const ecoPanelText = $('#ecoPanelText');
+const ecoPanelTags = $('#ecoPanelTags');
+let activeAgent = 0;
+
+function updateAgentUI(index) {
+  if (!Number.isFinite(index) || index < 0 || index >= AGENTS.length) return;
+  const agent = AGENTS[index];
+  agentButtons.forEach((b) => {
+    b.classList.toggle('is-active', Number(b.dataset.agent) === index);
+    b.setAttribute('aria-pressed', Number(b.dataset.agent) === index ? 'true' : 'false');
+  });
+  if (ecoPanelId) ecoPanelId.textContent = `AGENT / 0${index + 1}`;
+  if (ecoPanelTitle) ecoPanelTitle.textContent = agent.name;
+  if (ecoPanelText) ecoPanelText.textContent = agent.desc;
+  if (ecoPanelTags) {
+    ecoPanelTags.innerHTML = agent.tags.map((tag) => `<span>${tag}</span>`).join('');
+  }
+  if (index !== activeAgent) {
+    activeAgent = index;
+    if (HAS_MOTION && !reducedMotion && ecoPanelTitle) {
+      gsap.fromTo(ecoPanelTitle, { y: 8, opacity: 0.35 }, { y: 0, opacity: 1, duration: 0.45, ease: 'power2.out', overwrite: true });
+      gsap.fromTo(ecoPanelText, { y: 6, opacity: 0.25 }, { y: 0, opacity: 1, duration: 0.5, ease: 'power2.out', overwrite: true });
+    }
+  }
+}
+
+agentButtons.forEach((btn) => {
+  const index = Number(btn.dataset.agent);
+  btn.addEventListener('click', () => {
+    activeAgent = index;
+    updateAgentUI(index);
+    if (ecoScene) ecoScene.select(index);
+  });
+  btn.addEventListener('pointerenter', () => {
+    if (ecoScene && finePointer) ecoScene.setHovered(index);
+  });
+  btn.addEventListener('focus', () => {
+    updateAgentUI(index);
+    if (ecoScene) ecoScene.setHovered(index);
+  });
+  btn.addEventListener('pointerleave', () => {
+    if (ecoScene) ecoScene.setHovered(-1);
+  });
+  btn.addEventListener('blur', () => {
+    if (ecoScene) ecoScene.setHovered(-1);
+  });
+});
+
+/* ------------------------------------------------------------
+   Boot
+   ------------------------------------------------------------ */
+
+initScroll();
+initPointerFX();
+initReveals();
+initNavActive();
+initTimeline();
+initTech();
+initSolutions();
+initCounters();
+bootScenes();
+updateAgentUI(0);
+initIntro();
+
+window.addEventListener('load', () => {
+  if (HAS_MOTION) ScrollTrigger.refresh();
+});
+
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(() => { if (HAS_MOTION) ScrollTrigger.refresh(); });
+}
+
+</script>
+</body>
+</html>
